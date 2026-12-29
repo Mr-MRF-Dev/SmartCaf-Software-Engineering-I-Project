@@ -307,14 +307,14 @@ export default function AdminSupportPage() {
         <TabsList className="bg-card border border-border mx-auto">
           <TabsTrigger
             value="student-support"
-            className="data-[state=active]:bg-emerald-900 data-[state=active]:text-white dark:data-[state=active]:bg-emerald-700"
+            className="data-[state=active]:bg-orange-800 data-[state=active]:text-white dark:data-[state=active]:bg-orange-700"
           >
             <Users className="w-4 h-4 ml-2" />
             پشتیبانی دانشجویان
           </TabsTrigger>
           <TabsTrigger
             value="software-support"
-            className="data-[state=active]:bg-emerald-950 data-[state=active]:text-white dark:data-[state=active]:bg-emerald-800"
+            className="data-[state=active]:bg-orange-800 data-[state=active]:text-white dark:data-[state=active]:bg-orange-700"
           >
             <PackageCheck className="w-4 h-4 ml-2" />
             پشتیبانی نرم‌افزار
@@ -572,7 +572,7 @@ export default function AdminSupportPage() {
                                           <div
                                             className={`w-8 h-8 rounded-full flex items-center justify-center text-white text-sm font-bold ${
                                               response.userRole === "admin"
-                                                ? "bg-emerald-600"
+                                                ? "bg-orange-700"
                                                 : "bg-gray-600"
                                             }`}
                                           >
@@ -625,7 +625,7 @@ export default function AdminSupportPage() {
                                       className="bg-card border-border text-foreground dark:text-white resize-none text-right"
                                     />
                                     <div className="flex gap-2">
-                                      <Button className="flex-1 bg-emerald-600 hover:bg-emerald-700 dark:bg-emerald-700 dark:hover:bg-emerald-600">
+                                      <Button className="flex-1 bg-orange-700 hover:bg-orange-800 dark:bg-orange-700 dark:hover:bg-orange-800">
                                         <Send className="w-4 h-4 ml-2" />
                                         ارسال پاسخ
                                       </Button>
@@ -761,7 +761,7 @@ export default function AdminSupportPage() {
                             {version.version}
                           </h4>
                           {version.isCurrent && (
-                            <Badge className="bg-emerald-600 dark:bg-emerald-700 text-white">
+                            <Badge className="bg-orange-700 dark:bg-orange-700 text-white">
                               فعلی
                             </Badge>
                           )}
@@ -936,7 +936,7 @@ export default function AdminSupportPage() {
                       className="bg-card border-border text-foreground dark:text-white resize-none text-right"
                     />
                   </div>
-                  <Button className="w-full bg-emerald-600 hover:bg-emerald-700 dark:bg-emerald-700 dark:hover:bg-emerald-600">
+                  <Button className="w-full bg-orange-700 hover:bg-orange-800 dark:bg-orange-700 dark:hover:bg-orange-800">
                     <Plus className="w-4 h-4 ml-2" />
                     ارسال گزارش
                   </Button>

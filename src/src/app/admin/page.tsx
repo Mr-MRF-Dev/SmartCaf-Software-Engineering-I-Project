@@ -363,7 +363,7 @@ export default function AdminDashboard() {
               <h4 className="font-semibold text-foreground dark:text-white mb-3">
                 پشتیبانی فوری
               </h4>
-              <div className="bg-gradient-to-br from-emerald-50 to-emerald-50 dark:from-emerald-950 dark:to-emerald-950 rounded-lg p-4 border border-emerald-200 dark:border-emerald-800">
+              <div className="bg-orange-50 dark:bg-orange-950/30 rounded-lg p-4 border border-orange-200 dark:border-orange-900">
                 <div className="flex items-center gap-2 mb-3">
                   <AlertTriangle className="w-5 h-5 text-amber-600" />
                   <span className="text-sm font-medium text-foreground dark:text-white">
@@ -375,11 +375,11 @@ export default function AdminDashboard() {
                 </p>
                 <a
                   href="tel:09121234567"
-                  className="block w-full bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-lg text-center font-medium mb-2"
+                  className="block w-full bg-orange-700 hover:bg-orange-800 text-white px-4 py-2 rounded-lg text-center font-medium mb-2"
                 >
                   ۰۹۱۲-۱۲۳-۴۵۶۷
                 </a>
-                <Button className="w-full bg-emerald-600 hover:bg-emerald-700 gap-2">
+                <Button className="w-full bg-orange-700 hover:bg-orange-800 gap-2">
                   <MessageCircle className="w-4 h-4" />
                   چت آنلاین با پشتیبانی
                 </Button>

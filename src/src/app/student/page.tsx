@@ -131,7 +131,7 @@ export default function StudentDashboard() {
           </p>
         </div>
         <Link href="/student/reserve">
-          <Button className="bg-emerald-600 hover:bg-emerald-700 gap-2">
+          <Button className="bg-orange-700 hover:bg-orange-800 gap-2">
             <UtensilsCrossed className="w-4 h-4" />
             رزرو غذا
           </Button>
@@ -140,17 +140,17 @@ export default function StudentDashboard() {
 
       {/* Quick Stats */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <Card className="border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950">
+        <Card className="border-orange-200 dark:border-orange-900 bg-orange-50 dark:bg-orange-950/50">
           <CardContent className="pt-4 pb-3 px-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-emerald-100 flex items-center justify-center">
-                <CreditCard className="w-5 h-5 text-emerald-600" />
+              <div className="w-10 h-10 rounded-lg bg-orange-100 dark:bg-orange-900/50 flex items-center justify-center">
+                <CreditCard className="w-5 h-5 text-orange-700 dark:text-orange-300" />
               </div>
               <div>
-                <p className="text-xs text-emerald-600 dark:text-emerald-400">
+                <p className="text-xs text-orange-700 dark:text-orange-300">
                   موجودی کیف پول
                 </p>
-                <p className="text-sm font-bold text-emerald-800 dark:text-emerald-300">
+                <p className="text-sm font-bold text-orange-900 dark:text-orange-200">
                   {formatPrice(user.balance)}
                 </p>
               </div>
@@ -313,11 +313,11 @@ export default function StudentDashboard() {
       </div>
 
       {/* AI Suggestion Teaser */}
-      <Card className="border-emerald-200 bg-emerald-50/60 dark:border-emerald-900 dark:bg-emerald-950/30">
+      <Card className="border-orange-200 bg-orange-50/70 dark:border-orange-900 dark:bg-orange-950/40">
         <CardContent className="py-5 px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-emerald-900/60 flex items-center justify-center">
-              <Brain className="w-6 h-6 text-emerald-700 dark:text-emerald-300" />
+            <div className="w-12 h-12 rounded-xl bg-orange-100 dark:bg-orange-900/50 flex items-center justify-center">
+              <Brain className="w-6 h-6 text-orange-700 dark:text-orange-300" />
             </div>
             <div>
               <h3 className="font-semibold text-foreground dark:text-white">
@@ -329,7 +329,7 @@ export default function StudentDashboard() {
             </div>
           </div>
           <Link href="/student/ai-reserve">
-            <Button className="bg-emerald-700 hover:bg-emerald-800 dark:bg-emerald-600 dark:hover:bg-emerald-500 gap-2">
+            <Button className="bg-orange-700 hover:bg-orange-800 dark:bg-orange-700 dark:hover:bg-orange-800 gap-2">
               <Brain className="w-4 h-4" />
               مشاهده پیشنهادات
             </Button>
@@ -347,7 +347,7 @@ export default function StudentDashboard() {
         </CardHeader>
         <CardContent className="space-y-2">
           <div className="flex items-center gap-3 p-2 rounded-lg bg-emerald-50 dark:bg-emerald-950/40">
-            <div className="w-2 h-2 rounded-full bg-emerald-600 dark:bg-emerald-400 shrink-0" />
+            <div className="w-2 h-2 rounded-full bg-orange-700 dark:bg-emerald-400 shrink-0" />
             <p className="text-sm text-foreground dark:text-muted-foreground">
               برنامه غذایی فردا ۱۴۰۴/۱۱/۲۲ اعلام شد. همین الان رزرو کنید.
             </p>
@@ -396,7 +396,7 @@ export default function StudentDashboard() {
               </div>
             </div>
             <Link href="/student/support">
-              <Button className="bg-emerald-700 hover:bg-emerald-800 dark:bg-emerald-600 dark:hover:bg-emerald-500 gap-2 shrink-0">
+              <Button className="bg-orange-700 hover:bg-orange-800 dark:bg-orange-700 dark:hover:bg-orange-800 gap-2 shrink-0">
                 <MessageCircle className="w-4 h-4" />
                 ایجاد تیکت
               </Button>
@@ -467,7 +467,7 @@ export default function StudentDashboard() {
             <Button
               onClick={handleSubmitReview}
               disabled={submitting}
-              className="bg-emerald-600 hover:bg-emerald-700 gap-2"
+              className="bg-orange-700 hover:bg-orange-800 gap-2"
             >
               {submitting ? (
                 <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />

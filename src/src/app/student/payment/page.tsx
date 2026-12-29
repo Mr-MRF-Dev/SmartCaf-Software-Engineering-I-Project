@@ -76,7 +76,7 @@ export default function PaymentPage() {
       </div>
 
       {/* Wallet Card */}
-      <Card className="bg-gradient-to-l from-emerald-600 to-emerald-700 text-white border-0">
+      <Card className="bg-orange-800 text-white border-0">
         <CardContent className="p-6">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div className="flex items-center gap-4">
@@ -84,14 +84,14 @@ export default function PaymentPage() {
                 <Wallet className="w-7 h-7" />
               </div>
               <div>
-                <p className="text-sm text-emerald-100">موجودی کیف پول</p>
+                <p className="text-sm text-orange-100">موجودی کیف پول</p>
                 <p className="text-3xl font-bold mt-1">
                   {formatPrice(user.balance)}
                 </p>
               </div>
             </div>
             <Button
-              className="bg-card text-emerald-700 hover:bg-emerald-50 gap-2"
+              className="bg-card text-orange-800 hover:bg-orange-50 gap-2"
               onClick={() => setShowCharge(true)}
             >
               <ArrowUpCircle className="w-4 h-4" />
@@ -130,7 +130,7 @@ export default function PaymentPage() {
                     </span>
                     <Button
                       size="sm"
-                      className="bg-emerald-600 hover:bg-emerald-700"
+                      className="bg-orange-700 hover:bg-orange-800"
                       onClick={() => {
                         setSelectedReservation(res.id);
                         setShowPayConfirm(true);
@@ -223,7 +223,7 @@ export default function PaymentPage() {
                   }
                   className={
                     chargeAmount === String(amount)
-                      ? "bg-emerald-600 hover:bg-emerald-700"
+                      ? "bg-orange-700 hover:bg-orange-800"
                       : ""
                   }
                   onClick={() => setChargeAmount(String(amount))}
@@ -249,7 +249,7 @@ export default function PaymentPage() {
               انصراف
             </Button>
             <Button
-              className="bg-emerald-600 hover:bg-emerald-700"
+              className="bg-orange-700 hover:bg-orange-800"
               onClick={handleCharge}
             >
               پرداخت و شارژ
@@ -273,7 +273,7 @@ export default function PaymentPage() {
               انصراف
             </Button>
             <Button
-              className="bg-emerald-600 hover:bg-emerald-700"
+              className="bg-orange-700 hover:bg-orange-800"
               onClick={handlePay}
             >
               تایید پرداخت

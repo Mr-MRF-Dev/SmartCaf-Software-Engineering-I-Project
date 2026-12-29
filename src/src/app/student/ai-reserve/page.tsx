@@ -117,7 +117,7 @@ export default function AIReservePage() {
                     <div className="text-xs text-muted-foreground">تطابق</div>
                   </div>
                   <Button
-                    className="bg-emerald-600 hover:bg-emerald-700 gap-1"
+                    className="bg-orange-700 hover:bg-orange-800 gap-1"
                     onClick={() => handleReserve(rec.foodItem.name)}
                   >
                     <ShoppingCart className="w-4 h-4" />

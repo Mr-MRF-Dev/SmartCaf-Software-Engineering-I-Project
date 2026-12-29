@@ -164,7 +164,7 @@ export default function StudentSupportPage() {
         </div>
         <Dialog>
           <DialogTrigger asChild>
-            <Button className="bg-emerald-600 hover:bg-emerald-700 dark:bg-emerald-700 dark:hover:bg-emerald-600">
+            <Button className="bg-orange-700 hover:bg-orange-800 dark:bg-orange-700 dark:hover:bg-orange-800">
               <Plus className="w-4 h-4 ml-2" />
               تیکت جدید
             </Button>
@@ -290,7 +290,7 @@ export default function StudentSupportPage() {
                   className="bg-card border-border text-foreground dark:text-white resize-none"
                 />
               </div>
-              <Button className="w-full bg-emerald-600 hover:bg-emerald-700 dark:bg-emerald-700 dark:hover:bg-emerald-600">
+              <Button className="w-full bg-orange-700 hover:bg-orange-800 dark:bg-orange-700 dark:hover:bg-orange-800">
                 ارسال تیکت
               </Button>
             </div>
@@ -423,7 +423,7 @@ export default function StudentSupportPage() {
                       {/* Original Message */}
                       <div className="bg-muted dark:bg-card p-4 rounded-lg border border-border">
                         <div className="flex items-center gap-2 mb-2">
-                          <div className="w-8 h-8 rounded-full bg-emerald-600 flex items-center justify-center text-white text-sm font-bold">
+                          <div className="w-8 h-8 rounded-full bg-orange-700 flex items-center justify-center text-white text-sm font-bold">
                             {ticket.userName.charAt(0)}
                           </div>
                           <div>
@@ -462,7 +462,7 @@ export default function StudentSupportPage() {
                                   <div
                                     className={`w-8 h-8 rounded-full flex items-center justify-center text-white text-sm font-bold ${
                                       response.userRole === "admin"
-                                        ? "bg-emerald-600"
+                                        ? "bg-orange-700"
                                         : "bg-gray-600"
                                     }`}
                                   >
@@ -512,7 +512,7 @@ export default function StudentSupportPage() {
                               rows={3}
                               className="bg-card border-border text-foreground dark:text-white resize-none"
                             />
-                            <Button className="w-full bg-emerald-600 hover:bg-emerald-700 dark:bg-emerald-700 dark:hover:bg-emerald-600">
+                            <Button className="w-full bg-orange-700 hover:bg-orange-800 dark:bg-orange-700 dark:hover:bg-orange-800">
                               ارسال پاسخ
                             </Button>
                           </div>

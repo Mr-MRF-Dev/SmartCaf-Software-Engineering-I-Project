@@ -95,7 +95,7 @@ export default function MenuManagementPage() {
             key={date}
             variant={selectedDate === date ? "default" : "outline"}
             className={
-              selectedDate === date ? "bg-emerald-800 hover:bg-emerald-900" : ""
+              selectedDate === date ? "bg-orange-800 hover:bg-orange-900" : ""
             }
             onClick={() => setSelectedDate(date)}
           >

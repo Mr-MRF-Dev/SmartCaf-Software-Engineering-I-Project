@@ -47,7 +47,7 @@ export default function StudentLayout({
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
             <Link href="/student" className="flex items-center gap-2">
-              <div className="w-9 h-9 rounded-lg bg-emerald-600 flex items-center justify-center">
+              <div className="w-9 h-9 rounded-lg bg-orange-700 flex items-center justify-center">
                 <UtensilsCrossed className="w-5 h-5 text-white" />
               </div>
               <div className="flex flex-col">
@@ -74,7 +74,7 @@ export default function StudentLayout({
                       className={cn(
                         "gap-2",
                         isActive
-                          ? "bg-emerald-600 hover:bg-emerald-700 text-white"
+                          ? "bg-orange-700 hover:bg-orange-800 text-white"
                           : "text-muted-foreground hover:text-foreground",
                       )}
                     >
@@ -134,7 +134,7 @@ export default function StudentLayout({
                     className={cn(
                       "gap-1.5 whitespace-nowrap text-xs",
                       isActive
-                        ? "bg-emerald-600 hover:bg-emerald-700 text-white"
+                        ? "bg-orange-700 hover:bg-orange-800 text-white"
                         : "text-muted-foreground",
                     )}
                   >

@@ -418,7 +418,7 @@ export default function HistoryPage() {
               <Button
                 onClick={handleSubmitReview}
                 disabled={dialogSubmitting}
-                className="bg-emerald-600 hover:bg-emerald-700 gap-2"
+                className="bg-orange-700 hover:bg-orange-800 gap-2"
                 size="sm"
               >
                 {dialogSubmitting ? (

@@ -45,7 +45,7 @@ export default function AdminLayout({
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
             <Link href="/admin" className="flex items-center gap-2">
-              <div className="w-9 h-9 rounded-lg bg-emerald-700 dark:bg-emerald-600 flex items-center justify-center">
+              <div className="w-9 h-9 rounded-lg bg-orange-700 dark:bg-orange-700 flex items-center justify-center">
                 <Settings className="w-5 h-5 text-white" />
               </div>
               <div className="flex flex-col">
@@ -98,7 +98,7 @@ export default function AdminLayout({
                       className={cn(
                         "gap-1.5 whitespace-nowrap text-sm",
                         isActive
-                          ? "bg-emerald-700 dark:bg-emerald-600 text-white hover:bg-emerald-800 dark:hover:bg-emerald-500"
+                          ? "bg-orange-700 dark:bg-orange-700 text-white hover:bg-orange-900 dark:hover:bg-orange-800"
                           : "text-muted-foreground hover:text-foreground hover:bg-muted",
                       )}
                     >

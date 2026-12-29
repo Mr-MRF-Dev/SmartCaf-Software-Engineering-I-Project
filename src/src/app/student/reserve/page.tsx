@@ -216,7 +216,7 @@ export default function ReservePage() {
                   variant={selectedDate === date ? "default" : "outline"}
                   className={
                     selectedDate === date
-                      ? "bg-emerald-600 hover:bg-emerald-700 shrink-0"
+                      ? "bg-orange-700 hover:bg-orange-800 shrink-0"
                       : "shrink-0"
                   }
                   onClick={() => {
@@ -358,7 +358,7 @@ export default function ReservePage() {
                             <Button
                               size="sm"
                               disabled={!food.available}
-                              className="bg-emerald-600 hover:bg-emerald-700 gap-1"
+                              className="bg-orange-700 hover:bg-orange-800 gap-1"
                               onClick={() => handleReserve(food)}
                             >
                               <ShoppingCart className="w-3.5 h-3.5" />
@@ -633,7 +633,7 @@ export default function ReservePage() {
                       size="sm"
                       className={
                         selectedPortion === idx
-                          ? "bg-emerald-600 hover:bg-emerald-700"
+                          ? "bg-orange-700 hover:bg-orange-800"
                           : ""
                       }
                       onClick={() => setSelectedPortion(idx)}
@@ -723,7 +723,7 @@ export default function ReservePage() {
               انصراف
             </Button>
             <Button
-              className="bg-emerald-600 hover:bg-emerald-700 gap-1"
+              className="bg-orange-700 hover:bg-orange-800 gap-1"
               onClick={confirmReserve}
             >
               <Check className="w-4 h-4" />

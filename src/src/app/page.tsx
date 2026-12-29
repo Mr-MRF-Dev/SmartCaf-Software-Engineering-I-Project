@@ -22,7 +22,7 @@ export default function Home() {
 
       {/* Hero */}
       <header className="max-w-5xl mx-auto px-4 pt-16 pb-16 text-center">
-        <div className="w-20 h-20 rounded-2xl bg-emerald-600 flex items-center justify-center mx-auto mb-6">
+        <div className="w-20 h-20 rounded-2xl bg-orange-700 flex items-center justify-center mx-auto mb-6">
           <UtensilsCrossed className="w-10 h-10 text-white" />
         </div>
         <h1 className="text-4xl font-bold text-foreground dark:text-white mb-2">
@@ -38,7 +38,7 @@ export default function Home() {
         <div className="flex items-center justify-center gap-3">
           <Link
             href="/login"
-            className="inline-flex items-center gap-2 bg-emerald-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-emerald-700 transition-colors"
+            className="inline-flex items-center gap-2 bg-orange-700 text-white px-6 py-3 rounded-lg font-medium hover:bg-orange-800 transition-colors"
           >
             ورود به سامانه
             <ArrowLeft className="w-4 h-4" />

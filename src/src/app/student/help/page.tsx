@@ -475,7 +475,7 @@ export default function HelpPage() {
       </Tabs>
 
       {/* Still Need Help */}
-      <Card className="border-emerald-200 dark:border-emerald-800 bg-gradient-to-l from-emerald-50 to-white dark:from-emerald-950 dark:to-gray-900">
+      <Card className="border-orange-200 bg-orange-50/60 dark:border-orange-900 dark:bg-orange-950/30">
         <CardContent className="p-5">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div className="flex items-start gap-3">

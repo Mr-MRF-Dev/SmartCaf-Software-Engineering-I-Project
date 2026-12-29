@@ -100,7 +100,7 @@ export default function LoginPage() {
       <div className="w-full max-w-md">
         {/* Logo */}
         <div className="text-center mb-8">
-          <div className="w-16 h-16 rounded-2xl bg-emerald-600 flex items-center justify-center mx-auto mb-4">
+          <div className="w-16 h-16 rounded-2xl bg-orange-700 flex items-center justify-center mx-auto mb-4">
             <UtensilsCrossed className="w-8 h-8 text-white" />
           </div>
           <h1 className="text-2xl font-bold text-foreground dark:text-white">
@@ -187,7 +187,7 @@ export default function LoginPage() {
 
               <Button
                 type="submit"
-                className="w-full bg-emerald-600 hover:bg-emerald-700 gap-2"
+                className="w-full bg-orange-700 hover:bg-orange-800 gap-2"
                 disabled={loading}
               >
                 {loading ? (
@@ -325,7 +325,7 @@ export default function LoginPage() {
               </div>
               <Button
                 type="submit"
-                className="w-full bg-emerald-600 hover:bg-emerald-700 gap-2"
+                className="w-full bg-orange-700 hover:bg-orange-800 gap-2"
                 disabled={forgotLoading}
               >
                 {forgotLoading ? (
