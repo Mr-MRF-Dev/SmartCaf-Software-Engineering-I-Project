@@ -13,6 +13,10 @@
 
 **SmartCaf** (اسمارت کف) is a comprehensive Software Engineering I project at Isfahan University of Technology ([IUT](https://iut.ac.ir/)) for a modern smart cafeteria reservation system. The repository includes both the full software engineering documentation (analysis & design artifacts) and a working **Next.js web frontend** that demonstrates the system.
 
+## 🌐 Live Demo
+
+Check out the live demo: [SmartCaf](https://mr-mrf-dev.github.io/SmartCaf-Software-Engineering-I-Project/)
+
 ## 🎯 Project Objectives
 
 - Design an innovative solution for university cafeteria reservation management
