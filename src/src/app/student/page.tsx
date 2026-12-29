@@ -461,7 +461,7 @@ export default function StudentDashboard() {
               placeholder="نظر خود را اینجا بنویسید..."
               value={comment}
               onChange={(e) => setComment(e.target.value)}
-              className="min-h-[80px] resize-none"
+              className="min-h-20 resize-none"
             />
 
             <Button
