@@ -36,7 +36,7 @@ import {
 const revenueChartConfig = {
   totalRevenue: {
     label: "درآمد (تومان)",
-    color: "#10b981",
+    color: "var(--chart-1)",
   },
 } satisfies ChartConfig;
 
@@ -55,67 +55,67 @@ export default function AccountingPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-xl font-bold text-gray-900 dark:text-white">
+        <h1 className="text-xl font-bold text-foreground dark:text-white">
           حسابداری و مالی
         </h1>
-        <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
+        <p className="text-sm text-muted-foreground mt-1">
           گزارشات مالی و تراکنش‌های سامانه
         </p>
       </div>
 
       {/* Financial Summary */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-        <Card className="bg-emerald-50 dark:bg-emerald-950 border-emerald-200 dark:border-emerald-800">
+        <Card>
           <CardContent className="pt-4 pb-3 px-4">
             <div className="flex items-center gap-2 mb-2">
-              <DollarSign className="w-5 h-5 text-emerald-600" />
-              <p className="text-xs text-emerald-600 dark:text-emerald-400">
+              <DollarSign className="w-5 h-5 text-emerald-700 dark:text-emerald-300" />
+              <p className="text-xs text-muted-foreground">
                 کل درآمد هفته
               </p>
             </div>
-            <p className="text-xl font-bold text-emerald-800 dark:text-emerald-300">
+            <p className="text-xl font-bold text-foreground">
               {formatPrice(totalRevenue)}
             </p>
           </CardContent>
         </Card>
 
-        <Card className="bg-blue-50 dark:bg-blue-950 border-blue-200 dark:border-blue-800">
+        <Card>
           <CardContent className="pt-4 pb-3 px-4">
             <div className="flex items-center gap-2 mb-2">
-              <ArrowDownCircle className="w-5 h-5 text-blue-600" />
-              <p className="text-xs text-blue-600 dark:text-blue-400">
+              <ArrowDownCircle className="w-5 h-5 text-emerald-700 dark:text-emerald-300" />
+              <p className="text-xs text-muted-foreground">
                 پرداخت‌ها
               </p>
             </div>
-            <p className="text-xl font-bold text-blue-800 dark:text-blue-300">
+            <p className="text-xl font-bold text-foreground">
               {formatPrice(totalPayments)}
             </p>
           </CardContent>
         </Card>
 
-        <Card className="bg-amber-50 dark:bg-amber-950 border-amber-200 dark:border-amber-800">
+        <Card>
           <CardContent className="pt-4 pb-3 px-4">
             <div className="flex items-center gap-2 mb-2">
-              <ArrowUpCircle className="w-5 h-5 text-amber-600" />
-              <p className="text-xs text-amber-600 dark:text-amber-400">
+              <ArrowUpCircle className="w-5 h-5 text-amber-700 dark:text-amber-300" />
+              <p className="text-xs text-muted-foreground">
                 بازگشت وجوه
               </p>
             </div>
-            <p className="text-xl font-bold text-amber-800 dark:text-amber-300">
+            <p className="text-xl font-bold text-foreground">
               {formatPrice(totalRefunds)}
             </p>
           </CardContent>
         </Card>
 
-        <Card className="bg-purple-50 dark:bg-purple-950 border-purple-200 dark:border-purple-800">
+        <Card>
           <CardContent className="pt-4 pb-3 px-4">
             <div className="flex items-center gap-2 mb-2">
-              <Receipt className="w-5 h-5 text-purple-600" />
-              <p className="text-xs text-purple-600 dark:text-purple-400">
+              <Receipt className="w-5 h-5 text-emerald-700 dark:text-emerald-300" />
+              <p className="text-xs text-muted-foreground">
                 شارژ کیف پول
               </p>
             </div>
-            <p className="text-xl font-bold text-purple-800 dark:text-purple-300">
+            <p className="text-xl font-bold text-foreground">
               {formatPrice(totalCharges)}
             </p>
           </CardContent>
@@ -168,7 +168,7 @@ export default function AccountingPage() {
       <Card>
         <CardHeader className="pb-3">
           <CardTitle className="text-base flex items-center gap-2">
-            <Calculator className="w-4 h-4 text-gray-600" />
+            <Calculator className="w-4 h-4 text-muted-foreground" />
             آخرین تراکنش‌ها
           </CardTitle>
         </CardHeader>
@@ -215,7 +215,7 @@ export default function AccountingPage() {
                       {formatPrice(tx.amount)}
                     </span>
                   </TableCell>
-                  <TableCell className="text-sm text-gray-500">
+                  <TableCell className="text-sm text-muted-foreground">
                     {tx.date}
                   </TableCell>
                   <TableCell>

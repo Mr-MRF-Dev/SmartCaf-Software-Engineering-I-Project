@@ -68,10 +68,10 @@ export default function RulesPage() {
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
-          <h1 className="text-xl font-bold text-gray-900 dark:text-white">
+          <h1 className="text-xl font-bold text-foreground dark:text-white">
             قوانین و محدودیت‌ها
           </h1>
-          <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
+          <p className="text-sm text-muted-foreground mt-1">
             قوانین و محدودیت‌های سامانه را مدیریت کنید.
           </p>
         </div>
@@ -101,12 +101,12 @@ export default function RulesPage() {
         </Card>
         <Card>
           <CardContent className="pt-4 pb-3 px-4 flex items-center gap-3">
-            <AlertCircle className="w-8 h-8 text-gray-400" />
+            <AlertCircle className="w-8 h-8 text-muted-foreground" />
             <div>
-              <p className="text-2xl font-bold text-gray-600">
+              <p className="text-2xl font-bold text-muted-foreground">
                 {inactiveRules.length}
               </p>
-              <p className="text-xs text-gray-500">قانون غیرفعال</p>
+              <p className="text-xs text-muted-foreground">قانون غیرفعال</p>
             </div>
           </CardContent>
         </Card>
@@ -118,14 +118,14 @@ export default function RulesPage() {
           <Card
             key={rule.id}
             className={`transition-all ${
-              !rule.isActive ? "opacity-60 bg-gray-50 dark:bg-gray-800" : ""
+              !rule.isActive ? "opacity-60 bg-muted" : ""
             }`}
           >
             <CardContent className="p-4">
               <div className="flex items-start justify-between gap-4">
                 <div className="flex-1">
                   <div className="flex items-center gap-2 mb-1">
-                    <h3 className="font-semibold text-gray-900 dark:text-white">
+                    <h3 className="font-semibold text-foreground dark:text-white">
                       {rule.title}
                     </h3>
                     <Badge
@@ -135,10 +135,10 @@ export default function RulesPage() {
                       {rule.isActive ? "فعال" : "غیرفعال"}
                     </Badge>
                   </div>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">
+                  <p className="text-sm text-muted-foreground">
                     {rule.description}
                   </p>
-                  <p className="text-xs text-gray-400 mt-2">
+                  <p className="text-xs text-muted-foreground mt-2">
                     تاریخ ایجاد: {rule.createdAt}
                   </p>
                 </div>
@@ -146,7 +146,7 @@ export default function RulesPage() {
                   <Button
                     size="icon"
                     variant="ghost"
-                    className="text-gray-400 hover:text-blue-600"
+                    className="text-muted-foreground hover:text-emerald-600"
                   >
                     <Pencil className="w-4 h-4" />
                   </Button>
@@ -156,7 +156,7 @@ export default function RulesPage() {
                     className={`${
                       rule.isActive
                         ? "text-emerald-600 hover:text-red-600"
-                        : "text-gray-400 hover:text-emerald-600"
+                        : "text-muted-foreground hover:text-emerald-600"
                     }`}
                     onClick={() => handleToggle(rule.id)}
                   >

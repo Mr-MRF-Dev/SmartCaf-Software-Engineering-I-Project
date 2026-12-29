@@ -110,10 +110,10 @@ export default function HistoryPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-xl font-bold text-gray-900 dark:text-white">
+        <h1 className="text-xl font-bold text-foreground dark:text-white">
           تاریخچه سفارشات
         </h1>
-        <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
+        <p className="text-sm text-muted-foreground mt-1">
           لیست همه رزروها و سفارشات شما در یک نگاه.
         </p>
       </div>
@@ -123,7 +123,7 @@ export default function HistoryPage() {
         <CardContent className="p-4">
           <div className="flex flex-col sm:flex-row gap-3">
             <div className="relative flex-1">
-              <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+              <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
               <Input
                 placeholder="جستجو در سفارشات..."
                 className="pr-9"
@@ -149,7 +149,7 @@ export default function HistoryPage() {
       </Card>
 
       {/* Results Summary */}
-      <div className="flex items-center gap-2 text-sm text-gray-500">
+      <div className="flex items-center gap-2 text-sm text-muted-foreground">
         <span>{filtered.length} سفارش یافت شد</span>
       </div>
 
@@ -199,7 +199,7 @@ export default function HistoryPage() {
                       ))}
                     </div>
                   ) : res.status === "delivered" ? (
-                    <span className="text-xs text-gray-400">بدون امتیاز</span>
+                    <span className="text-xs text-muted-foreground">بدون امتیاز</span>
                   ) : (
                     <span className="text-xs text-gray-300">—</span>
                   )}
@@ -241,7 +241,7 @@ export default function HistoryPage() {
                   <span className="text-2xl">{res.foodItem.image}</span>
                   <div>
                     <p className="font-medium text-sm">{res.foodItem.name}</p>
-                    <p className="text-xs text-gray-500">
+                    <p className="text-xs text-muted-foreground">
                       {res.date} - {getMealLabel(res.meal)} - {res.portion}
                     </p>
                     {reviews[res.id] && (
@@ -297,7 +297,7 @@ export default function HistoryPage() {
         <Card>
           <CardContent className="py-12 text-center">
             <History className="w-12 h-12 text-gray-300 mx-auto mb-3" />
-            <p className="text-gray-500">سفارشی با این مشخصات یافت نشد.</p>
+            <p className="text-muted-foreground">سفارشی با این مشخصات یافت نشد.</p>
           </CardContent>
         </Card>
       )}
@@ -310,40 +310,40 @@ export default function HistoryPage() {
           </DialogHeader>
           {selectedRes && (
             <div className="space-y-4">
-              <div className="flex items-center gap-3 p-3 bg-gray-50 dark:bg-gray-800 rounded-lg">
+              <div className="flex items-center gap-3 p-3 bg-muted rounded-lg">
                 <span className="text-3xl">{selectedRes.foodItem.image}</span>
                 <div>
                   <p className="font-semibold">{selectedRes.foodItem.name}</p>
-                  <p className="text-sm text-gray-500 dark:text-gray-400">
+                  <p className="text-sm text-muted-foreground">
                     {selectedRes.foodItem.description}
                   </p>
                 </div>
               </div>
 
               <div className="grid grid-cols-2 gap-3 text-sm">
-                <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-3">
-                  <p className="text-gray-500 dark:text-gray-400">تاریخ</p>
+                <div className="bg-muted rounded-lg p-3">
+                  <p className="text-muted-foreground">تاریخ</p>
                   <p className="font-medium">{selectedRes.date}</p>
                 </div>
-                <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-3">
-                  <p className="text-gray-500 dark:text-gray-400">وعده</p>
+                <div className="bg-muted rounded-lg p-3">
+                  <p className="text-muted-foreground">وعده</p>
                   <p className="font-medium">
                     {getMealLabel(selectedRes.meal)}
                   </p>
                 </div>
-                <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-3">
-                  <p className="text-gray-500 dark:text-gray-400">پرس</p>
+                <div className="bg-muted rounded-lg p-3">
+                  <p className="text-muted-foreground">پرس</p>
                   <p className="font-medium">{selectedRes.portion}</p>
                 </div>
-                <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-3">
-                  <p className="text-gray-500 dark:text-gray-400">مبلغ</p>
+                <div className="bg-muted rounded-lg p-3">
+                  <p className="text-muted-foreground">مبلغ</p>
                   <p className="font-medium">
                     {formatPrice(selectedRes.totalPrice)}
                   </p>
                 </div>
               </div>
 
-              <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-3 text-center">
+              <div className="bg-muted rounded-lg p-3 text-center">
                 <Badge
                   variant={getStatusBadgeVariant(selectedRes.status)}
                   className="mb-2"
@@ -353,8 +353,8 @@ export default function HistoryPage() {
                 {(selectedRes.status === "paid" ||
                   selectedRes.status === "reserved") && (
                   <div className="mt-2">
-                    <QrCode className="w-16 h-16 text-gray-600 mx-auto" />
-                    <p className="text-xs text-gray-500 mt-1">
+                    <QrCode className="w-16 h-16 text-muted-foreground mx-auto" />
+                    <p className="text-xs text-muted-foreground mt-1">
                       کد: {selectedRes.qrCode}
                     </p>
                   </div>
@@ -366,14 +366,14 @@ export default function HistoryPage() {
           {/* Rating & Comment Section */}
           {selectedRes && selectedRes.status === "delivered" && (
             <div className="border-t pt-4 space-y-3">
-              <h4 className="text-sm font-semibold text-gray-900 dark:text-white flex items-center gap-2">
+              <h4 className="text-sm font-semibold text-foreground dark:text-white flex items-center gap-2">
                 <Star className="w-4 h-4 text-amber-500" />
                 {reviews[selectedRes.id] ? "امتیاز و نظر شما" : "امتیاز دهید"}
               </h4>
 
               {/* Star Rating */}
               <div className="flex items-center gap-2">
-                <span className="text-sm text-gray-500 dark:text-gray-400">
+                <span className="text-sm text-muted-foreground">
                   امتیاز:
                 </span>
                 <div className="flex items-center gap-1">
@@ -390,7 +390,7 @@ export default function HistoryPage() {
                         className={`w-5 h-5 transition-colors ${
                           star <= (dialogHover || dialogRating)
                             ? "text-amber-400 fill-amber-400"
-                            : "text-gray-300 dark:text-gray-600"
+                            : "text-gray-300 dark:text-muted-foreground"
                         }`}
                       />
                     </button>

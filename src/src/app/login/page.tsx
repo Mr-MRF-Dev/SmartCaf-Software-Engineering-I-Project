@@ -96,20 +96,20 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen bg-linear-to-bl from-emerald-50 via-white to-emerald-50 dark:from-gray-950 dark:via-gray-900 dark:to-gray-950 flex items-center justify-center p-4">
+    <div className="min-h-screen bg-background flex items-center justify-center p-4">
       <div className="w-full max-w-md">
         {/* Logo */}
         <div className="text-center mb-8">
           <div className="w-16 h-16 rounded-2xl bg-emerald-600 flex items-center justify-center mx-auto mb-4">
             <UtensilsCrossed className="w-8 h-8 text-white" />
           </div>
-          <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
+          <h1 className="text-2xl font-bold text-foreground dark:text-white">
             اسمارت کف
           </h1>
           <p className="text-sm font-medium text-emerald-600 dark:text-emerald-400 mt-1">
             دانشگاه صنعتی اصفهان
           </p>
-          <p className="text-gray-500 dark:text-gray-400 text-sm mt-1">
+          <p className="text-muted-foreground text-sm mt-1">
             سامانه هوشمند رزرو غذای دانشگاه
           </p>
           {/* Home Button */}
@@ -117,7 +117,7 @@ export default function LoginPage() {
             variant="ghost"
             size="sm"
             asChild
-            className="mt-3 gap-1.5 text-gray-500 hover:text-emerald-600 dark:text-gray-400 dark:hover:text-emerald-400"
+            className="mt-3 gap-1.5 text-muted-foreground hover:text-emerald-600 dark:text-muted-foreground dark:hover:text-emerald-400"
           >
             <Link href="/">
               <Home className="w-4 h-4" />
@@ -173,7 +173,7 @@ export default function LoginPage() {
                   />
                   <button
                     type="button"
-                    className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600"
+                    className="absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-muted-foreground"
                     onClick={() => setShowPassword(!showPassword)}
                   >
                     {showPassword ? (
@@ -213,17 +213,17 @@ export default function LoginPage() {
               </div>
             </form>
 
-            <div className="mt-6 pt-4 border-t border-gray-100 dark:border-gray-700">
-              <p className="text-xs text-gray-400 text-center">
+            <div className="mt-6 pt-4 border-t border-border">
+              <p className="text-xs text-muted-foreground text-center">
                 برای ورود به عنوان دانشجو: نام کاربری ۵ رقمی و هر رمز عبوری
               </p>
-              <p className="text-xs text-gray-400 text-center mt-1">
+              <p className="text-xs text-muted-foreground text-center mt-1">
                 برای ورود به عنوان مدیر: نام کاربری{" "}
-                <span className="font-mono bg-gray-100 dark:bg-gray-700 px-1 rounded">
+                <span className="font-mono bg-muted px-1 rounded">
                   admin
                 </span>{" "}
                 و رمز{" "}
-                <span className="font-mono bg-gray-100 dark:bg-gray-700 px-1 rounded">
+                <span className="font-mono bg-muted px-1 rounded">
                   admin
                 </span>
               </p>
@@ -267,7 +267,7 @@ export default function LoginPage() {
           </CardContent>
         </Card>
 
-        <p className="text-center text-xs text-gray-400 mt-6">
+        <p className="text-center text-xs text-muted-foreground mt-6">
           سامانه هوشمند رزرو غذا - اسمارت کف © ۱۴۰۴
         </p>
       </div>
@@ -287,14 +287,14 @@ export default function LoginPage() {
               <div className="w-14 h-14 rounded-full bg-emerald-100 dark:bg-emerald-900 flex items-center justify-center mx-auto">
                 <CheckCircle2 className="w-7 h-7 text-emerald-600 dark:text-emerald-400" />
               </div>
-              <h3 className="font-semibold text-gray-900 dark:text-white">
+              <h3 className="font-semibold text-foreground dark:text-white">
                 ایمیل ارسال شد!
               </h3>
-              <p className="text-sm text-gray-500 dark:text-gray-400">
+              <p className="text-sm text-muted-foreground">
                 لینک بازیابی رمز عبور به ایمیل شما ارسال شد. لطفا صندوق ورودی
                 خود را بررسی کنید.
               </p>
-              <p className="text-xs text-gray-400">
+              <p className="text-xs text-muted-foreground">
                 (این یک شبیه‌سازی است و ایمیلی ارسال نمی‌شود)
               </p>
               <Button
@@ -308,7 +308,7 @@ export default function LoginPage() {
             </div>
           ) : (
             <form onSubmit={handleForgotPassword} className="space-y-4">
-              <p className="text-sm text-gray-500 dark:text-gray-400">
+              <p className="text-sm text-muted-foreground">
                 شماره دانشجویی یا ایمیل خود را وارد کنید تا لینک بازیابی رمز
                 عبور برای شما ارسال شود.
               </p>

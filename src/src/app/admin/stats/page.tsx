@@ -23,19 +23,19 @@ import { mockDailyStats, formatPrice } from "@/lib/mock-data";
 const ordersChartConfig = {
   totalOrders: {
     label: "کل سفارشات",
-    color: "#3b82f6",
+    color: "var(--chart-1)",
   },
   breakfastOrders: {
     label: "صبحانه",
-    color: "#f59e0b",
+    color: "var(--chart-2)",
   },
   lunchOrders: {
     label: "ناهار",
-    color: "#10b981",
+    color: "var(--chart-3)",
   },
   dinnerOrders: {
     label: "شام",
-    color: "#6366f1",
+    color: "var(--chart-4)",
   },
 } satisfies ChartConfig;
 
@@ -51,25 +51,25 @@ export default function StatsPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-xl font-bold text-gray-900 dark:text-white">
+        <h1 className="text-xl font-bold text-foreground dark:text-white">
           آمار و گزارشات
         </h1>
-        <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
+        <p className="text-sm text-muted-foreground mt-1">
           نمای کلی از عملکرد سامانه در هفته اخیر
         </p>
       </div>
 
       {/* Summary Stats */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-        <Card className="bg-blue-50 dark:bg-blue-950 border-blue-200 dark:border-blue-800">
+        <Card className="bg-emerald-50 dark:bg-emerald-950 border-emerald-200 dark:border-emerald-800">
           <CardContent className="pt-4 pb-3 px-4">
-            <p className="text-xs text-blue-600 dark:text-blue-400">
+            <p className="text-xs text-emerald-600 dark:text-emerald-400">
               کل سفارشات
             </p>
-            <p className="text-2xl font-bold text-blue-800 dark:text-blue-300 mt-1">
+            <p className="text-2xl font-bold text-emerald-800 dark:text-emerald-300 mt-1">
               {totalOrders.toLocaleString("fa-IR")}
             </p>
-            <p className="text-xs text-blue-500 mt-1">در ۷ روز اخیر</p>
+            <p className="text-xs text-emerald-500 mt-1">در ۷ روز اخیر</p>
           </CardContent>
         </Card>
 
@@ -114,7 +114,7 @@ export default function StatsPage() {
       <Card>
         <CardHeader className="pb-3">
           <CardTitle className="text-base flex items-center gap-2">
-            <BarChart3 className="w-4 h-4 text-blue-600" />
+            <BarChart3 className="w-4 h-4 text-emerald-600" />
             نمودار سفارشات ۷ روز اخیر
           </CardTitle>
         </CardHeader>
@@ -157,7 +157,7 @@ export default function StatsPage() {
       <Card>
         <CardHeader className="pb-3">
           <CardTitle className="text-base flex items-center gap-2">
-            <Calendar className="w-4 h-4 text-gray-600" />
+            <Calendar className="w-4 h-4 text-muted-foreground" />
             جزئیات روزانه
           </CardTitle>
         </CardHeader>

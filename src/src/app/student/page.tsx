@@ -123,10 +123,10 @@ export default function StudentDashboard() {
       {/* Welcome Section */}
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
+          <h1 className="text-2xl font-bold text-foreground dark:text-white">
             سلام، {user.name}! 👋
           </h1>
-          <p className="text-gray-500 dark:text-gray-400 text-sm mt-1">
+          <p className="text-muted-foreground text-sm mt-1">
             به سامانه رزرو غذای دانشگاه خوش آمدید.
           </p>
         </div>
@@ -161,14 +161,14 @@ export default function StudentDashboard() {
         <Card>
           <CardContent className="pt-4 pb-3 px-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center">
-                <CalendarDays className="w-5 h-5 text-blue-600" />
+              <div className="w-10 h-10 rounded-lg bg-emerald-100 dark:bg-emerald-900/50 flex items-center justify-center">
+                <CalendarDays className="w-5 h-5 text-emerald-700 dark:text-emerald-300" />
               </div>
               <div>
-                <p className="text-xs text-gray-500 dark:text-gray-400">
+                <p className="text-xs text-muted-foreground">
                   رزروهای فعال
                 </p>
-                <p className="text-sm font-bold text-gray-900 dark:text-white">
+                <p className="text-sm font-bold text-foreground dark:text-white">
                   {activeReservations.length} عدد
                 </p>
               </div>
@@ -179,14 +179,14 @@ export default function StudentDashboard() {
         <Card>
           <CardContent className="pt-4 pb-3 px-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-purple-100 flex items-center justify-center">
-                <TrendingUp className="w-5 h-5 text-purple-600" />
+              <div className="w-10 h-10 rounded-lg bg-emerald-100 dark:bg-emerald-900/50 flex items-center justify-center">
+                <TrendingUp className="w-5 h-5 text-emerald-700 dark:text-emerald-300" />
               </div>
               <div>
-                <p className="text-xs text-gray-500 dark:text-gray-400">
+                <p className="text-xs text-muted-foreground">
                   کل سفارشات
                 </p>
-                <p className="text-sm font-bold text-gray-900 dark:text-white">
+                <p className="text-sm font-bold text-foreground dark:text-white">
                   {mockReservations.length} عدد
                 </p>
               </div>
@@ -197,14 +197,14 @@ export default function StudentDashboard() {
         <Card>
           <CardContent className="pt-4 pb-3 px-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-amber-100 flex items-center justify-center">
-                <Bell className="w-5 h-5 text-amber-600" />
+              <div className="w-10 h-10 rounded-lg bg-emerald-100 dark:bg-emerald-900/50 flex items-center justify-center">
+                <Bell className="w-5 h-5 text-emerald-700 dark:text-emerald-300" />
               </div>
               <div>
-                <p className="text-xs text-gray-500 dark:text-gray-400">
+                <p className="text-xs text-muted-foreground">
                   اعلان‌ها
                 </p>
-                <p className="text-sm font-bold text-gray-900 dark:text-white">
+                <p className="text-sm font-bold text-foreground dark:text-white">
                   ۲ جدید
                 </p>
               </div>
@@ -233,11 +233,11 @@ export default function StudentDashboard() {
                     {menu.foods.map((food) => (
                       <div
                         key={food.id}
-                        className="flex items-center gap-1.5 bg-gray-50 dark:bg-gray-800 rounded-md px-2 py-1 text-sm"
+                        className="flex items-center gap-1.5 bg-muted rounded-md px-2 py-1 text-sm"
                       >
                         <span>{food.image}</span>
                         <span>{food.name}</span>
-                        <span className="text-xs text-gray-400">
+                        <span className="text-xs text-muted-foreground">
                           {formatPrice(food.price)}
                         </span>
                       </div>
@@ -246,7 +246,7 @@ export default function StudentDashboard() {
                 </div>
               ))
             ) : (
-              <p className="text-gray-400 text-sm text-center py-4">
+              <p className="text-muted-foreground text-sm text-center py-4">
                 برنامه غذایی امروز هنوز اعلام نشده است.
               </p>
             )}
@@ -265,7 +265,7 @@ export default function StudentDashboard() {
         <Card>
           <CardHeader className="pb-3">
             <CardTitle className="text-base flex items-center gap-2">
-              <History className="w-4 h-4 text-blue-600" />
+              <History className="w-4 h-4 text-emerald-700 dark:text-emerald-300" />
               رزروهای فعال
             </CardTitle>
           </CardHeader>
@@ -280,7 +280,7 @@ export default function StudentDashboard() {
                     <span className="text-2xl">{res.foodItem.image}</span>
                     <div>
                       <p className="text-sm font-medium">{res.foodItem.name}</p>
-                      <p className="text-xs text-gray-500">
+                      <p className="text-xs text-muted-foreground">
                         {res.date} - {getMealLabel(res.meal)}
                       </p>
                     </div>
@@ -289,21 +289,21 @@ export default function StudentDashboard() {
                     <Badge variant={getStatusBadgeVariant(res.status)}>
                       {getStatusLabel(res.status)}
                     </Badge>
-                    <p className="text-xs text-gray-500 mt-1">
+                    <p className="text-xs text-muted-foreground mt-1">
                       {formatPrice(res.totalPrice)}
                     </p>
                   </div>
                 </div>
               ))
             ) : (
-              <p className="text-gray-400 text-sm text-center py-4">
+              <p className="text-muted-foreground text-sm text-center py-4">
                 رزرو فعالی ندارید.
               </p>
             )}
             <Link href="/student/history">
               <Button
                 variant="outline"
-                className="w-full mt-2 text-blue-600 border-blue-200 hover:bg-blue-50"
+                className="w-full mt-2 text-emerald-700 border-emerald-200 hover:bg-emerald-50 dark:text-emerald-300 dark:border-emerald-900 dark:hover:bg-emerald-950/50"
               >
                 مشاهده تاریخچه کامل
               </Button>
@@ -313,23 +313,23 @@ export default function StudentDashboard() {
       </div>
 
       {/* AI Suggestion Teaser */}
-      <Card className="border-purple-200 dark:border-purple-800 bg-gradient-to-l from-purple-50 to-white dark:from-purple-950 dark:to-gray-900">
+      <Card className="border-emerald-200 bg-emerald-50/60 dark:border-emerald-900 dark:bg-emerald-950/30">
         <CardContent className="py-5 px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center">
-              <Brain className="w-6 h-6 text-purple-600" />
+            <div className="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-emerald-900/60 flex items-center justify-center">
+              <Brain className="w-6 h-6 text-emerald-700 dark:text-emerald-300" />
             </div>
             <div>
-              <h3 className="font-semibold text-gray-900 dark:text-white">
+              <h3 className="font-semibold text-foreground dark:text-white">
                 پیشنهاد هوشمند غذا
               </h3>
-              <p className="text-sm text-gray-500 dark:text-gray-400">
+              <p className="text-sm text-muted-foreground">
                 بر اساس سلیقه و سابقه سفارشاتتان، بهترین غذا را پیشنهاد می‌دهیم.
               </p>
             </div>
           </div>
           <Link href="/student/ai-reserve">
-            <Button className="bg-purple-600 hover:bg-purple-700 gap-2">
+            <Button className="bg-emerald-700 hover:bg-emerald-800 dark:bg-emerald-600 dark:hover:bg-emerald-500 gap-2">
               <Brain className="w-4 h-4" />
               مشاهده پیشنهادات
             </Button>
@@ -346,15 +346,15 @@ export default function StudentDashboard() {
           </CardTitle>
         </CardHeader>
         <CardContent className="space-y-2">
-          <div className="flex items-center gap-3 p-2 rounded-lg bg-blue-50 dark:bg-blue-950">
-            <div className="w-2 h-2 rounded-full bg-blue-500 shrink-0" />
-            <p className="text-sm text-gray-700 dark:text-gray-300">
+          <div className="flex items-center gap-3 p-2 rounded-lg bg-emerald-50 dark:bg-emerald-950/40">
+            <div className="w-2 h-2 rounded-full bg-emerald-600 dark:bg-emerald-400 shrink-0" />
+            <p className="text-sm text-foreground dark:text-muted-foreground">
               برنامه غذایی فردا ۱۴۰۴/۱۱/۲۲ اعلام شد. همین الان رزرو کنید.
             </p>
           </div>
-          <div className="flex items-center gap-3 p-2 rounded-lg bg-amber-50 dark:bg-amber-950">
+          <div className="flex items-center gap-3 p-2 rounded-lg bg-amber-50 dark:bg-amber-950/30">
             <div className="w-2 h-2 rounded-full bg-amber-500 shrink-0" />
-            <p className="text-sm text-gray-700 dark:text-gray-300">
+            <p className="text-sm text-foreground dark:text-muted-foreground">
               سفارش جوجه‌کباب شما برای شام امشب آماده تحویل است. کد QR خود را
               همراه داشته باشید.
             </p>
@@ -363,31 +363,31 @@ export default function StudentDashboard() {
       </Card>
 
       {/* Support Section */}
-      <Card className="border-red-200 dark:border-red-800 bg-gradient-to-l from-red-50 to-white dark:from-red-950 dark:to-gray-900">
+      <Card className="border-border bg-muted/50">
         <CardContent className="p-5">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div className="flex items-start gap-3">
-              <div className="w-12 h-12 rounded-xl bg-red-100 dark:bg-red-900 flex items-center justify-center shrink-0">
-                <HelpCircle className="w-6 h-6 text-red-600 dark:text-red-400" />
+              <div className="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-emerald-900/50 flex items-center justify-center shrink-0">
+                <HelpCircle className="w-6 h-6 text-emerald-700 dark:text-emerald-300" />
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 dark:text-white mb-1">
+                <h3 className="font-semibold text-foreground dark:text-white mb-1">
                   پشتیبانی فوری
                 </h3>
-                <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">
+                <p className="text-sm text-muted-foreground mb-2">
                   مشکلی دارید؟ تیم پشتیبانی ما ۲۴ ساعته آماده کمک به شماست.
                 </p>
                 <div className="flex flex-wrap gap-3 text-sm">
                   <a
                     href="tel:02188776655"
-                    className="flex items-center gap-1 text-red-600 dark:text-red-400 hover:text-red-700 dark:hover:text-red-300"
+                    className="flex items-center gap-1 text-emerald-700 dark:text-emerald-300 hover:text-emerald-800 dark:hover:text-emerald-200"
                   >
                     <Phone className="w-4 h-4" />
                     ۰۲۱-۸۸۷۷۶۶۵۵
                   </a>
                   <a
                     href="mailto:support@smartcaf.ir"
-                    className="flex items-center gap-1 text-red-600 dark:text-red-400 hover:text-red-700 dark:hover:text-red-300"
+                    className="flex items-center gap-1 text-emerald-700 dark:text-emerald-300 hover:text-emerald-800 dark:hover:text-emerald-200"
                   >
                     <Mail className="w-4 h-4" />
                     support@smartcaf.ir
@@ -396,7 +396,7 @@ export default function StudentDashboard() {
               </div>
             </div>
             <Link href="/student/support">
-              <Button className="bg-red-600 hover:bg-red-700 gap-2 shrink-0">
+              <Button className="bg-emerald-700 hover:bg-emerald-800 dark:bg-emerald-600 dark:hover:bg-emerald-500 gap-2 shrink-0">
                 <MessageCircle className="w-4 h-4" />
                 ایجاد تیکت
               </Button>
@@ -415,14 +415,14 @@ export default function StudentDashboard() {
         </CardHeader>
         <CardContent className="space-y-5">
           {/* Submit Review Form */}
-          <div className="border rounded-lg p-4 space-y-4 bg-gray-50 dark:bg-gray-900">
-            <h4 className="text-sm font-semibold text-gray-900 dark:text-white">
+          <div className="border rounded-lg p-4 space-y-4 bg-muted dark:bg-card">
+            <h4 className="text-sm font-semibold text-foreground dark:text-white">
               نظر خود را درباره غذای امروز بنویسید
             </h4>
 
             {/* Star Rating */}
             <div className="flex items-center gap-2">
-              <span className="text-sm text-gray-500 dark:text-gray-400">
+              <span className="text-sm text-muted-foreground">
                 امتیاز شما:
               </span>
               <div className="flex items-center gap-1">
@@ -439,7 +439,7 @@ export default function StudentDashboard() {
                       className={`w-6 h-6 transition-colors ${
                         star <= (hoverRating || rating)
                           ? "text-amber-400 fill-amber-400"
-                          : "text-gray-300 dark:text-gray-600"
+                          : "text-gray-300 dark:text-muted-foreground"
                       }`}
                     />
                   </button>
@@ -503,7 +503,7 @@ export default function StudentDashboard() {
                   />
                 ))}
               </div>
-              <p className="text-xs text-gray-400 mt-1">
+              <p className="text-xs text-muted-foreground mt-1">
                 {mockComments.length} نظر
               </p>
             </div>
@@ -515,15 +515,15 @@ export default function StudentDashboard() {
                 const percentage = (count / mockComments.length) * 100;
                 return (
                   <div key={star} className="flex items-center gap-2 text-xs">
-                    <span className="w-3 text-gray-500">{star}</span>
+                    <span className="w-3 text-muted-foreground">{star}</span>
                     <Star className="w-3 h-3 text-amber-400 fill-amber-400" />
-                    <div className="flex-1 h-2 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
+                    <div className="flex-1 h-2 bg-gray-200 dark:bg-muted rounded-full overflow-hidden">
                       <div
                         className="h-full bg-amber-400 rounded-full transition-all"
                         style={{ width: `${percentage}%` }}
                       />
                     </div>
-                    <span className="w-6 text-gray-400 text-left">{count}</span>
+                    <span className="w-6 text-muted-foreground text-left">{count}</span>
                   </div>
                 );
               })}
@@ -542,7 +542,7 @@ export default function StudentDashboard() {
                       </AvatarFallback>
                     </Avatar>
                     <div>
-                      <p className="text-sm font-medium text-gray-900 dark:text-white">
+                      <p className="text-sm font-medium text-foreground dark:text-white">
                         {c.user}
                       </p>
                       <div className="flex items-center gap-1">
@@ -563,14 +563,14 @@ export default function StudentDashboard() {
                     <Badge variant="outline" className="text-xs">
                       {c.meal}
                     </Badge>
-                    <p className="text-xs text-gray-400 mt-1">{c.date}</p>
+                    <p className="text-xs text-muted-foreground mt-1">{c.date}</p>
                   </div>
                 </div>
-                <p className="text-sm text-gray-600 dark:text-gray-300 pr-10">
+                <p className="text-sm text-muted-foreground pr-10">
                   {c.comment}
                 </p>
                 <div className="flex items-center gap-1 pr-10">
-                  <button className="flex items-center gap-1 text-xs text-gray-400 hover:text-emerald-600 transition-colors">
+                  <button className="flex items-center gap-1 text-xs text-muted-foreground hover:text-emerald-600 transition-colors">
                     <ThumbsUp className="w-3.5 h-3.5" />
                     {c.likes}
                   </button>

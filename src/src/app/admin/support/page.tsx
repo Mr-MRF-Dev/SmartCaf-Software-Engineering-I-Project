@@ -95,7 +95,7 @@ export default function AdminSupportPage() {
         return (
           <Badge
             variant="outline"
-            className="bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300 border-blue-200 dark:border-blue-800"
+            className="bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800"
           >
             باز
           </Badge>
@@ -113,7 +113,7 @@ export default function AdminSupportPage() {
         return (
           <Badge
             variant="outline"
-            className="bg-green-50 dark:bg-green-950 text-green-700 dark:text-green-300 border-green-200 dark:border-green-800"
+            className="bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800"
           >
             حل شده
           </Badge>
@@ -122,7 +122,7 @@ export default function AdminSupportPage() {
         return (
           <Badge
             variant="outline"
-            className="bg-gray-50 dark:bg-gray-950 text-gray-700 dark:text-gray-300 border-gray-200 dark:border-gray-800"
+            className="bg-muted dark:bg-card text-foreground dark:text-muted-foreground border-border"
           >
             بسته شده
           </Badge>
@@ -148,7 +148,7 @@ export default function AdminSupportPage() {
         return (
           <Badge
             variant="outline"
-            className="bg-orange-50 dark:bg-orange-950 text-orange-700 dark:text-orange-300 border-orange-200 dark:border-orange-800"
+            className="bg-amber-50 dark:bg-amber-950 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-800"
           >
             مهم
           </Badge>
@@ -157,7 +157,7 @@ export default function AdminSupportPage() {
         return (
           <Badge
             variant="outline"
-            className="bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300 border-blue-200 dark:border-blue-800"
+            className="bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800"
           >
             متوسط
           </Badge>
@@ -166,7 +166,7 @@ export default function AdminSupportPage() {
         return (
           <Badge
             variant="outline"
-            className="bg-gray-50 dark:bg-gray-950 text-gray-700 dark:text-gray-300 border-gray-200 dark:border-gray-800"
+            className="bg-muted dark:bg-card text-foreground dark:text-muted-foreground border-border"
           >
             کم
           </Badge>
@@ -192,7 +192,7 @@ export default function AdminSupportPage() {
         return (
           <Badge
             variant="outline"
-            className="bg-green-50 dark:bg-green-950 text-green-700 dark:text-green-300 border-green-200 dark:border-green-800 flex items-center gap-1 w-fit"
+            className="bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800 flex items-center gap-1 w-fit"
           >
             <Lightbulb className="w-3 h-3" />
             ویژگی
@@ -202,7 +202,7 @@ export default function AdminSupportPage() {
         return (
           <Badge
             variant="outline"
-            className="bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300 border-blue-200 dark:border-blue-800 flex items-center gap-1 w-fit"
+            className="bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800 flex items-center gap-1 w-fit"
           >
             <TrendingUp className="w-3 h-3" />
             بهبود
@@ -212,7 +212,7 @@ export default function AdminSupportPage() {
         return (
           <Badge
             variant="outline"
-            className="bg-purple-50 dark:bg-purple-950 text-purple-700 dark:text-purple-300 border-purple-200 dark:border-purple-800 flex items-center gap-1 w-fit"
+            className="bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800 flex items-center gap-1 w-fit"
           >
             <HelpCircle className="w-3 h-3" />
             سوال
@@ -229,7 +229,7 @@ export default function AdminSupportPage() {
         return (
           <Badge
             variant="outline"
-            className="bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300 border-blue-200 dark:border-blue-800"
+            className="bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800"
           >
             ارسال شده
           </Badge>
@@ -247,7 +247,7 @@ export default function AdminSupportPage() {
         return (
           <Badge
             variant="outline"
-            className="bg-purple-50 dark:bg-purple-950 text-purple-700 dark:text-purple-300 border-purple-200 dark:border-purple-800"
+            className="bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800"
           >
             در حال انجام
           </Badge>
@@ -256,7 +256,7 @@ export default function AdminSupportPage() {
         return (
           <Badge
             variant="outline"
-            className="bg-green-50 dark:bg-green-950 text-green-700 dark:text-green-300 border-green-200 dark:border-green-800"
+            className="bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800"
           >
             حل شده
           </Badge>
@@ -295,26 +295,26 @@ export default function AdminSupportPage() {
   return (
     <div className="container py-8 px-4" dir="rtl">
       <div className="mb-6">
-        <h1 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">
+        <h1 className="text-3xl font-bold text-foreground dark:text-white mb-2">
           مرکز پشتیبانی
         </h1>
-        <p className="text-gray-600 dark:text-gray-400">
+        <p className="text-muted-foreground">
           مدیریت تیکت‌های دانشجویان و پشتیبانی نرم‌افزار
         </p>
       </div>
 
       <Tabs defaultValue="student-support" className="space-y-6">
-        <TabsList className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 mx-auto">
+        <TabsList className="bg-card border border-border mx-auto">
           <TabsTrigger
             value="student-support"
-            className="data-[state=active]:bg-slate-900 data-[state=active]:text-white dark:data-[state=active]:bg-slate-700"
+            className="data-[state=active]:bg-emerald-900 data-[state=active]:text-white dark:data-[state=active]:bg-emerald-700"
           >
             <Users className="w-4 h-4 ml-2" />
             پشتیبانی دانشجویان
           </TabsTrigger>
           <TabsTrigger
             value="software-support"
-            className="data-[state=active]:bg-blue-950 data-[state=active]:text-white dark:data-[state=active]:bg-blue-800"
+            className="data-[state=active]:bg-emerald-950 data-[state=active]:text-white dark:data-[state=active]:bg-emerald-800"
           >
             <PackageCheck className="w-4 h-4 ml-2" />
             پشتیبانی نرم‌افزار
@@ -325,24 +325,24 @@ export default function AdminSupportPage() {
         <TabsContent value="student-support" className="space-y-6" dir="rtl">
           {/* Stats */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4" dir="rtl">
-            <Card className="bg-white dark:bg-gray-900 border-blue-200 dark:border-blue-800">
+            <Card className="bg-card border-emerald-200 dark:border-emerald-800">
               <CardHeader className="pb-1">
-                <CardTitle className="text-sm font-medium text-gray-600 dark:text-gray-400">
+                <CardTitle className="text-sm font-medium text-muted-foreground">
                   تیکت‌های باز
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="text-3xl font-bold text-blue-700 dark:text-blue-400">
+                <div className="text-3xl font-bold text-emerald-700 dark:text-emerald-400">
                   {openTickets}
                 </div>
-                <p className="text-xs text-gray-500 dark:text-gray-500 mt-1">
+                <p className="text-xs text-muted-foreground mt-1">
                   نیاز به بررسی
                 </p>
               </CardContent>
             </Card>
-            <Card className="bg-white dark:bg-gray-900 border-yellow-200 dark:border-yellow-800">
+            <Card className="bg-card border-yellow-200 dark:border-yellow-800">
               <CardHeader className="pb-1">
-                <CardTitle className="text-sm font-medium text-gray-600 dark:text-gray-400">
+                <CardTitle className="text-sm font-medium text-muted-foreground">
                   در حال بررسی
                 </CardTitle>
               </CardHeader>
@@ -350,22 +350,22 @@ export default function AdminSupportPage() {
                 <div className="text-3xl font-bold text-yellow-700 dark:text-yellow-400">
                   {inProgressTickets}
                 </div>
-                <p className="text-xs text-gray-500 dark:text-gray-500 mt-1">
+                <p className="text-xs text-muted-foreground mt-1">
                   در دست اقدام
                 </p>
               </CardContent>
             </Card>
-            <Card className="bg-white dark:bg-gray-900 border-green-200 dark:border-green-800">
+            <Card className="bg-card border-emerald-200 dark:border-emerald-800">
               <CardHeader className="pb-1">
-                <CardTitle className="text-sm font-medium text-gray-600 dark:text-gray-400">
+                <CardTitle className="text-sm font-medium text-muted-foreground">
                   حل شده امروز
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="text-3xl font-bold text-green-700 dark:text-green-400">
+                <div className="text-3xl font-bold text-emerald-700 dark:text-emerald-400">
                   {resolvedToday}
                 </div>
-                <p className="text-xs text-gray-500 dark:text-gray-500 mt-1">
+                <p className="text-xs text-muted-foreground mt-1">
                   بسته شده
                 </p>
               </CardContent>
@@ -373,14 +373,14 @@ export default function AdminSupportPage() {
           </div>
 
           {/* Tickets Table */}
-          <Card className="bg-white dark:bg-gray-900 border-gray-200 dark:border-gray-800">
+          <Card className="bg-card border-border">
             <CardHeader>
               <div className="flex items-center justify-between">
                 <div>
-                  <CardTitle className="text-gray-900 dark:text-white">
+                  <CardTitle className="text-foreground dark:text-white">
                     تیکت‌های دانشجویان
                   </CardTitle>
-                  <CardDescription className="text-gray-600 dark:text-gray-400">
+                  <CardDescription className="text-muted-foreground">
                     مدیریت و پاسخگویی به درخواست‌ها
                   </CardDescription>
                 </div>
@@ -389,40 +389,40 @@ export default function AdminSupportPage() {
                   value={ticketFilter}
                   onValueChange={setTicketFilter}
                 >
-                  <SelectTrigger className="w-[180px] bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white text-right">
+                  <SelectTrigger className="w-[180px] bg-card border-border text-foreground dark:text-white text-right">
                     <SelectValue placeholder="فیلتر وضعیت" />
                   </SelectTrigger>
                   <SelectContent
-                    className="bg-white dark:bg-gray-950 border-gray-200 dark:border-gray-800"
+                    className="bg-card border-border"
                     dir="rtl"
                   >
                     <SelectItem
                       value="all"
-                      className="text-gray-900 dark:text-white text-right"
+                      className="text-foreground dark:text-white text-right"
                     >
                       همه
                     </SelectItem>
                     <SelectItem
                       value="open"
-                      className="text-gray-900 dark:text-white text-right"
+                      className="text-foreground dark:text-white text-right"
                     >
                       باز
                     </SelectItem>
                     <SelectItem
                       value="in-progress"
-                      className="text-gray-900 dark:text-white text-right"
+                      className="text-foreground dark:text-white text-right"
                     >
                       در حال بررسی
                     </SelectItem>
                     <SelectItem
                       value="resolved"
-                      className="text-gray-900 dark:text-white text-right"
+                      className="text-foreground dark:text-white text-right"
                     >
                       حل شده
                     </SelectItem>
                     <SelectItem
                       value="closed"
-                      className="text-gray-900 dark:text-white text-right"
+                      className="text-foreground dark:text-white text-right"
                     >
                       بسته شده
                     </SelectItem>
@@ -433,29 +433,29 @@ export default function AdminSupportPage() {
             <CardContent>
               <Table>
                 <TableHeader>
-                  <TableRow className="border-gray-200 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-950">
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                  <TableRow className="border-border hover:bg-muted dark:hover:bg-card">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       شناسه
                     </TableHead>
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       دانشجو
                     </TableHead>
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       موضوع
                     </TableHead>
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       دسته
                     </TableHead>
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       اولویت
                     </TableHead>
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       وضعیت
                     </TableHead>
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       تاریخ
                     </TableHead>
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       عملیات
                     </TableHead>
                   </TableRow>
@@ -464,25 +464,25 @@ export default function AdminSupportPage() {
                   {filteredTickets.map((ticket) => (
                     <TableRow
                       key={ticket.id}
-                      className="border-gray-200 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-950"
+                      className="border-border hover:bg-muted dark:hover:bg-card"
                     >
-                      <TableCell className="text-gray-900 dark:text-white font-mono text-sm">
+                      <TableCell className="text-foreground dark:text-white font-mono text-sm">
                         {ticket.id}
                       </TableCell>
-                      <TableCell className="text-gray-900 dark:text-white">
+                      <TableCell className="text-foreground dark:text-white">
                         {ticket.userName}
                       </TableCell>
-                      <TableCell className="text-gray-900 dark:text-white max-w-xs truncate">
+                      <TableCell className="text-foreground dark:text-white max-w-xs truncate">
                         {ticket.subject}
                       </TableCell>
-                      <TableCell className="text-gray-600 dark:text-gray-400">
+                      <TableCell className="text-muted-foreground">
                         {getCategoryLabel(ticket.category)}
                       </TableCell>
                       <TableCell>{getPriorityBadge(ticket.priority)}</TableCell>
                       <TableCell>
                         {getTicketStatusBadge(ticket.status)}
                       </TableCell>
-                      <TableCell className="text-gray-600 dark:text-gray-400 text-sm">
+                      <TableCell className="text-muted-foreground text-sm">
                         {ticket.createdAt}
                       </TableCell>
                       <TableCell>
@@ -492,19 +492,19 @@ export default function AdminSupportPage() {
                               variant="outline"
                               size="sm"
                               onClick={() => setSelectedTicket(ticket)}
-                              className="border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white hover:bg-gray-50 dark:hover:bg-gray-950"
+                              className="border-border text-foreground dark:text-white hover:bg-muted dark:hover:bg-card"
                             >
                               مشاهده
                             </Button>
                           </DialogTrigger>
                           <DialogContent
-                            className="max-w-3xl bg-white dark:bg-gray-950 border-gray-200 dark:border-gray-800 max-h-[80vh] overflow-y-auto"
+                            className="max-w-3xl bg-card border-border max-h-[80vh] overflow-y-auto"
                             dir="rtl"
                           >
                             <DialogHeader>
                               <div className="flex items-start justify-between">
                                 <div>
-                                  <DialogTitle className="text-gray-900 dark:text-white mb-2">
+                                  <DialogTitle className="text-foreground dark:text-white mb-2">
                                     {ticket.subject}
                                   </DialogTitle>
                                   <div className="flex gap-2 flex-wrap">
@@ -512,7 +512,7 @@ export default function AdminSupportPage() {
                                     {getPriorityBadge(ticket.priority)}
                                     <Badge
                                       variant="outline"
-                                      className="bg-gray-50 dark:bg-gray-950 text-gray-700 dark:text-gray-300 border-gray-200 dark:border-gray-800"
+                                      className="bg-muted dark:bg-card text-foreground dark:text-muted-foreground border-border"
                                     >
                                       {getCategoryLabel(ticket.category)}
                                     </Badge>
@@ -522,31 +522,31 @@ export default function AdminSupportPage() {
                             </DialogHeader>
                             <div className="mt-4 space-y-4">
                               {/* Ticket Info */}
-                              <div className="grid grid-cols-2 gap-4 p-4 bg-gray-50 dark:bg-gray-950 rounded-lg border border-gray-200 dark:border-gray-800">
+                              <div className="grid grid-cols-2 gap-4 p-4 bg-muted dark:bg-card rounded-lg border border-border">
                                 <div>
-                                  <p className="text-sm text-gray-600 dark:text-gray-400">
+                                  <p className="text-sm text-muted-foreground">
                                     دانشجو
                                   </p>
-                                  <p className="font-semibold text-gray-900 dark:text-white">
+                                  <p className="font-semibold text-foreground dark:text-white">
                                     {ticket.userName}
                                   </p>
                                 </div>
                                 <div>
-                                  <p className="text-sm text-gray-600 dark:text-gray-400">
+                                  <p className="text-sm text-muted-foreground">
                                     تاریخ ایجاد
                                   </p>
-                                  <p className="font-semibold text-gray-900 dark:text-white">
+                                  <p className="font-semibold text-foreground dark:text-white">
                                     {ticket.createdAt}
                                   </p>
                                 </div>
                               </div>
 
                               {/* Original Message */}
-                              <div className="bg-blue-50 dark:bg-blue-950 p-4 rounded-lg border border-blue-200 dark:border-blue-800">
-                                <h4 className="text-sm font-semibold text-gray-900 dark:text-white mb-2">
+                              <div className="bg-emerald-50 dark:bg-emerald-950 p-4 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                                <h4 className="text-sm font-semibold text-foreground dark:text-white mb-2">
                                   پیام اولیه
                                 </h4>
-                                <p className="text-sm text-gray-700 dark:text-gray-300 whitespace-pre-wrap">
+                                <p className="text-sm text-foreground dark:text-muted-foreground whitespace-pre-wrap">
                                   {ticket.description}
                                 </p>
                               </div>
@@ -554,9 +554,9 @@ export default function AdminSupportPage() {
                               {/* Responses */}
                               {ticket.responses.length > 0 && (
                                 <>
-                                  <Separator className="bg-gray-200 dark:bg-gray-800" />
+                                  <Separator className="bg-gray-200 dark:bg-muted" />
                                   <div className="space-y-3">
-                                    <h4 className="text-sm font-semibold text-gray-900 dark:text-white">
+                                    <h4 className="text-sm font-semibold text-foreground dark:text-white">
                                       پاسخ‌ها
                                     </h4>
                                     {ticket.responses.map((response) => (
@@ -564,39 +564,39 @@ export default function AdminSupportPage() {
                                         key={response.id}
                                         className={`p-4 rounded-lg border ${
                                           response.userRole === "admin"
-                                            ? "bg-green-50 dark:bg-green-950 border-green-200 dark:border-green-800"
-                                            : "bg-gray-50 dark:bg-gray-950 border-gray-200 dark:border-gray-800"
+                                            ? "bg-emerald-50 dark:bg-emerald-950 border-emerald-200 dark:border-emerald-800"
+                                            : "bg-muted dark:bg-card border-border"
                                         }`}
                                       >
                                         <div className="flex items-center gap-2 mb-2">
                                           <div
                                             className={`w-8 h-8 rounded-full flex items-center justify-center text-white text-sm font-bold ${
                                               response.userRole === "admin"
-                                                ? "bg-green-600"
+                                                ? "bg-emerald-600"
                                                 : "bg-gray-600"
                                             }`}
                                           >
                                             {response.userName.charAt(0)}
                                           </div>
                                           <div>
-                                            <p className="text-sm font-semibold text-gray-900 dark:text-white">
+                                            <p className="text-sm font-semibold text-foreground dark:text-white">
                                               {response.userName}
                                               {response.userRole ===
                                                 "admin" && (
                                                 <Badge
                                                   variant="outline"
-                                                  className="mr-2 text-xs bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300 border-green-200 dark:border-green-800"
+                                                  className="mr-2 text-xs bg-emerald-100 dark:bg-emerald-900 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800"
                                                 >
                                                   پشتیبان
                                                 </Badge>
                                               )}
                                             </p>
-                                            <p className="text-xs text-gray-500 dark:text-gray-500">
+                                            <p className="text-xs text-muted-foreground">
                                               {response.createdAt}
                                             </p>
                                           </div>
                                         </div>
-                                        <p className="text-sm text-gray-700 dark:text-gray-300 whitespace-pre-wrap">
+                                        <p className="text-sm text-foreground dark:text-muted-foreground whitespace-pre-wrap">
                                           {response.message}
                                         </p>
                                       </div>
@@ -609,11 +609,11 @@ export default function AdminSupportPage() {
                               {(ticket.status === "open" ||
                                 ticket.status === "in-progress") && (
                                 <>
-                                  <Separator className="bg-gray-200 dark:bg-gray-800" />
+                                  <Separator className="bg-gray-200 dark:bg-muted" />
                                   <div className="space-y-3">
                                     <Label
                                       htmlFor="admin-reply"
-                                      className="text-gray-900 dark:text-white"
+                                      className="text-foreground dark:text-white"
                                     >
                                       پاسخ پشتیبان
                                     </Label>
@@ -622,10 +622,10 @@ export default function AdminSupportPage() {
                                       placeholder="پاسخ خود را بنویسید..."
                                       rows={4}
                                       dir="rtl"
-                                      className="bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white resize-none text-right"
+                                      className="bg-card border-border text-foreground dark:text-white resize-none text-right"
                                     />
                                     <div className="flex gap-2">
-                                      <Button className="flex-1 bg-green-600 hover:bg-green-700 dark:bg-green-700 dark:hover:bg-green-600">
+                                      <Button className="flex-1 bg-emerald-600 hover:bg-emerald-700 dark:bg-emerald-700 dark:hover:bg-emerald-600">
                                         <Send className="w-4 h-4 ml-2" />
                                         ارسال پاسخ
                                       </Button>
@@ -633,34 +633,34 @@ export default function AdminSupportPage() {
                                         dir="rtl"
                                         defaultValue={ticket.status}
                                       >
-                                        <SelectTrigger className="w-[200px] bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white text-right">
+                                        <SelectTrigger className="w-[200px] bg-card border-border text-foreground dark:text-white text-right">
                                           <SelectValue placeholder="تغییر وضعیت" />
                                         </SelectTrigger>
                                         <SelectContent
-                                          className="bg-white dark:bg-gray-950 border-gray-200 dark:border-gray-800"
+                                          className="bg-card border-border"
                                           dir="rtl"
                                         >
                                           <SelectItem
                                             value="open"
-                                            className="text-gray-900 dark:text-white text-right"
+                                            className="text-foreground dark:text-white text-right"
                                           >
                                             باز
                                           </SelectItem>
                                           <SelectItem
                                             value="in-progress"
-                                            className="text-gray-900 dark:text-white text-right"
+                                            className="text-foreground dark:text-white text-right"
                                           >
                                             در حال بررسی
                                           </SelectItem>
                                           <SelectItem
                                             value="resolved"
-                                            className="text-gray-900 dark:text-white text-right"
+                                            className="text-foreground dark:text-white text-right"
                                           >
                                             حل شده
                                           </SelectItem>
                                           <SelectItem
                                             value="closed"
-                                            className="text-gray-900 dark:text-white text-right"
+                                            className="text-foreground dark:text-white text-right"
                                           >
                                             بسته شده
                                           </SelectItem>
@@ -686,9 +686,9 @@ export default function AdminSupportPage() {
         <TabsContent value="software-support" className="space-y-6" dir="rtl">
           {/* Stats */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <Card className="bg-white dark:bg-gray-900 border-red-200 dark:border-red-800">
+            <Card className="bg-card border-red-200 dark:border-red-800">
               <CardHeader className="pb-3">
-                <CardTitle className="text-sm font-medium text-gray-600 dark:text-gray-400">
+                <CardTitle className="text-sm font-medium text-muted-foreground">
                   باگ‌های بحرانی
                 </CardTitle>
               </CardHeader>
@@ -696,37 +696,37 @@ export default function AdminSupportPage() {
                 <div className="text-3xl font-bold text-red-700 dark:text-red-400">
                   {criticalIssues}
                 </div>
-                <p className="text-xs text-gray-500 dark:text-gray-500 mt-1">
+                <p className="text-xs text-muted-foreground mt-1">
                   نیاز به اقدام فوری
                 </p>
               </CardContent>
             </Card>
-            <Card className="bg-white dark:bg-gray-900 border-orange-200 dark:border-orange-800">
+            <Card className="bg-card border-amber-200 dark:border-amber-800">
               <CardHeader className="pb-3">
-                <CardTitle className="text-sm font-medium text-gray-600 dark:text-gray-400">
+                <CardTitle className="text-sm font-medium text-muted-foreground">
                   مشکلات مهم
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="text-3xl font-bold text-orange-700 dark:text-orange-400">
+                <div className="text-3xl font-bold text-amber-700 dark:text-amber-400">
                   {highIssues}
                 </div>
-                <p className="text-xs text-gray-500 dark:text-gray-500 mt-1">
+                <p className="text-xs text-muted-foreground mt-1">
                   اولویت بالا
                 </p>
               </CardContent>
             </Card>
-            <Card className="bg-white dark:bg-gray-900 border-blue-200 dark:border-blue-800">
+            <Card className="bg-card border-emerald-200 dark:border-emerald-800">
               <CardHeader className="pb-3">
-                <CardTitle className="text-sm font-medium text-gray-600 dark:text-gray-400">
+                <CardTitle className="text-sm font-medium text-muted-foreground">
                   نسخه فعلی
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="text-3xl font-bold text-blue-700 dark:text-blue-400">
+                <div className="text-3xl font-bold text-emerald-700 dark:text-emerald-400">
                   {currentVersion?.version}
                 </div>
-                <p className="text-xs text-gray-500 dark:text-gray-500 mt-1">
+                <p className="text-xs text-muted-foreground mt-1">
                   {currentVersion?.releaseDate}
                 </p>
               </CardContent>
@@ -735,12 +735,12 @@ export default function AdminSupportPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {/* Version Manager */}
-            <Card className="bg-white dark:bg-gray-900 border-gray-200 dark:border-gray-800">
+            <Card className="bg-card border-border">
               <CardHeader>
-                <CardTitle className="text-gray-900 dark:text-white">
+                <CardTitle className="text-foreground dark:text-white">
                   مدیریت نسخه‌ها
                 </CardTitle>
-                <CardDescription className="text-gray-600 dark:text-gray-400">
+                <CardDescription className="text-muted-foreground">
                   تاریخچه نسخه‌های نرم‌افزار
                 </CardDescription>
               </CardHeader>
@@ -751,29 +751,29 @@ export default function AdminSupportPage() {
                       key={version.version}
                       className={`p-4 rounded-lg border ${
                         version.isCurrent
-                          ? "bg-blue-50 dark:bg-blue-950 border-blue-300 dark:border-blue-800"
-                          : "bg-gray-50 dark:bg-gray-950 border-gray-200 dark:border-gray-800"
+                          ? "bg-emerald-50 dark:bg-emerald-950 border-emerald-300 dark:border-emerald-800"
+                          : "bg-muted dark:bg-card border-border"
                       }`}
                     >
                       <div className="flex items-center justify-between mb-2">
                         <div className="flex items-center gap-2">
-                          <h4 className="font-bold text-gray-900 dark:text-white">
+                          <h4 className="font-bold text-foreground dark:text-white">
                             {version.version}
                           </h4>
                           {version.isCurrent && (
-                            <Badge className="bg-blue-600 dark:bg-blue-700 text-white">
+                            <Badge className="bg-emerald-600 dark:bg-emerald-700 text-white">
                               فعلی
                             </Badge>
                           )}
                         </div>
-                        <span className="text-sm text-gray-600 dark:text-gray-400">
+                        <span className="text-sm text-muted-foreground">
                           {version.releaseDate}
                         </span>
                       </div>
-                      <ul className="space-y-1 text-sm text-gray-700 dark:text-gray-300">
+                      <ul className="space-y-1 text-sm text-foreground dark:text-muted-foreground">
                         {version.changes.map((change, idx) => (
                           <li key={idx} className="flex items-start gap-2">
-                            <CheckCircle2 className="w-4 h-4 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
+                            <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 flex-shrink-0 mt-0.5" />
                             <span>{change}</span>
                           </li>
                         ))}
@@ -785,12 +785,12 @@ export default function AdminSupportPage() {
             </Card>
 
             {/* Submit Issue to Company */}
-            <Card className="bg-white dark:bg-gray-900 border-gray-200 dark:border-gray-800">
+            <Card className="bg-card border-border">
               <CardHeader>
-                <CardTitle className="text-gray-900 dark:text-white">
+                <CardTitle className="text-foreground dark:text-white">
                   گزارش مشکل به شرکت
                 </CardTitle>
-                <CardDescription className="text-gray-600 dark:text-gray-400">
+                <CardDescription className="text-muted-foreground">
                   ارسال باگ یا درخواست ویژگی جدید
                 </CardDescription>
               </CardHeader>
@@ -799,39 +799,39 @@ export default function AdminSupportPage() {
                   <div className="space-y-2">
                     <Label
                       htmlFor="issue-type"
-                      className="text-gray-900 dark:text-white"
+                      className="text-foreground dark:text-white"
                     >
                       نوع گزارش
                     </Label>
                     <Select dir="rtl">
-                      <SelectTrigger className="bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white text-right">
+                      <SelectTrigger className="bg-card border-border text-foreground dark:text-white text-right">
                         <SelectValue placeholder="انتخاب کنید" />
                       </SelectTrigger>
                       <SelectContent
-                        className="bg-white dark:bg-gray-950 border-gray-200 dark:border-gray-800"
+                        className="bg-card border-border"
                         dir="rtl"
                       >
                         <SelectItem
                           value="bug"
-                          className="text-gray-900 dark:text-white text-right"
+                          className="text-foreground dark:text-white text-right"
                         >
                           🐛 باگ
                         </SelectItem>
                         <SelectItem
                           value="feature"
-                          className="text-gray-900 dark:text-white text-right"
+                          className="text-foreground dark:text-white text-right"
                         >
                           💡 ویژگی جدید
                         </SelectItem>
                         <SelectItem
                           value="improvement"
-                          className="text-gray-900 dark:text-white text-right"
+                          className="text-foreground dark:text-white text-right"
                         >
                           📈 بهبود
                         </SelectItem>
                         <SelectItem
                           value="question"
-                          className="text-gray-900 dark:text-white text-right"
+                          className="text-foreground dark:text-white text-right"
                         >
                           ❓ سوال
                         </SelectItem>
@@ -841,23 +841,23 @@ export default function AdminSupportPage() {
                   <div className="space-y-2">
                     <Label
                       htmlFor="issue-version"
-                      className="text-gray-900 dark:text-white"
+                      className="text-foreground dark:text-white"
                     >
                       نسخه نرم‌افزار
                     </Label>
                     <Select dir="rtl" defaultValue={currentVersion?.version}>
-                      <SelectTrigger className="bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white text-right">
+                      <SelectTrigger className="bg-card border-border text-foreground dark:text-white text-right">
                         <SelectValue />
                       </SelectTrigger>
                       <SelectContent
-                        className="bg-white dark:bg-gray-950 border-gray-200 dark:border-gray-800"
+                        className="bg-card border-border"
                         dir="rtl"
                       >
                         {mockVersions.map((v) => (
                           <SelectItem
                             key={v.version}
                             value={v.version}
-                            className="text-gray-900 dark:text-white text-right"
+                            className="text-foreground dark:text-white text-right"
                           >
                             {v.version}
                           </SelectItem>
@@ -868,39 +868,39 @@ export default function AdminSupportPage() {
                   <div className="space-y-2">
                     <Label
                       htmlFor="issue-priority"
-                      className="text-gray-900 dark:text-white"
+                      className="text-foreground dark:text-white"
                     >
                       اولویت
                     </Label>
                     <Select dir="rtl">
-                      <SelectTrigger className="bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white text-right">
+                      <SelectTrigger className="bg-card border-border text-foreground dark:text-white text-right">
                         <SelectValue placeholder="انتخاب کنید" />
                       </SelectTrigger>
                       <SelectContent
-                        className="bg-white dark:bg-gray-950 border-gray-200 dark:border-gray-800"
+                        className="bg-card border-border"
                         dir="rtl"
                       >
                         <SelectItem
                           value="low"
-                          className="text-gray-900 dark:text-white text-right"
+                          className="text-foreground dark:text-white text-right"
                         >
                           کم
                         </SelectItem>
                         <SelectItem
                           value="medium"
-                          className="text-gray-900 dark:text-white text-right"
+                          className="text-foreground dark:text-white text-right"
                         >
                           متوسط
                         </SelectItem>
                         <SelectItem
                           value="high"
-                          className="text-gray-900 dark:text-white text-right"
+                          className="text-foreground dark:text-white text-right"
                         >
                           مهم
                         </SelectItem>
                         <SelectItem
                           value="critical"
-                          className="text-gray-900 dark:text-white text-right"
+                          className="text-foreground dark:text-white text-right"
                         >
                           بحرانی
                         </SelectItem>
@@ -910,7 +910,7 @@ export default function AdminSupportPage() {
                   <div className="space-y-2">
                     <Label
                       htmlFor="issue-title"
-                      className="text-gray-900 dark:text-white"
+                      className="text-foreground dark:text-white"
                     >
                       عنوان
                     </Label>
@@ -918,13 +918,13 @@ export default function AdminSupportPage() {
                       id="issue-title"
                       placeholder="عنوان مشکل یا درخواست"
                       dir="rtl"
-                      className="bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white text-right"
+                      className="bg-card border-border text-foreground dark:text-white text-right"
                     />
                   </div>
                   <div className="space-y-2">
                     <Label
                       htmlFor="issue-description"
-                      className="text-gray-900 dark:text-white"
+                      className="text-foreground dark:text-white"
                     >
                       توضیحات کامل
                     </Label>
@@ -933,10 +933,10 @@ export default function AdminSupportPage() {
                       placeholder="توضیحات دقیق مشکل یا درخواست خود را بنویسید..."
                       rows={4}
                       dir="rtl"
-                      className="bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white resize-none text-right"
+                      className="bg-card border-border text-foreground dark:text-white resize-none text-right"
                     />
                   </div>
-                  <Button className="w-full bg-blue-600 hover:bg-blue-700 dark:bg-blue-700 dark:hover:bg-blue-600">
+                  <Button className="w-full bg-emerald-600 hover:bg-emerald-700 dark:bg-emerald-700 dark:hover:bg-emerald-600">
                     <Plus className="w-4 h-4 ml-2" />
                     ارسال گزارش
                   </Button>
@@ -946,14 +946,14 @@ export default function AdminSupportPage() {
           </div>
 
           {/* Software Issues Table */}
-          <Card className="bg-white dark:bg-gray-900 border-gray-200 dark:border-gray-800">
+          <Card className="bg-card border-border">
             <CardHeader>
               <div className="flex items-center justify-between">
                 <div>
-                  <CardTitle className="text-gray-900 dark:text-white">
+                  <CardTitle className="text-foreground dark:text-white">
                     گزارش‌های ارسالی
                   </CardTitle>
-                  <CardDescription className="text-gray-600 dark:text-gray-400">
+                  <CardDescription className="text-muted-foreground">
                     پیگیری مشکلات و درخواست‌های ارسال شده به شرکت
                   </CardDescription>
                 </div>
@@ -962,46 +962,46 @@ export default function AdminSupportPage() {
                   value={issueFilter}
                   onValueChange={setIssueFilter}
                 >
-                  <SelectTrigger className="w-[180px] bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white text-right">
+                  <SelectTrigger className="w-[180px] bg-card border-border text-foreground dark:text-white text-right">
                     <SelectValue placeholder="فیلتر وضعیت" />
                   </SelectTrigger>
                   <SelectContent
-                    className="bg-white dark:bg-gray-950 border-gray-200 dark:border-gray-800"
+                    className="bg-card border-border"
                     dir="rtl"
                   >
                     <SelectItem
                       value="all"
-                      className="text-gray-900 dark:text-white text-right"
+                      className="text-foreground dark:text-white text-right"
                     >
                       همه
                     </SelectItem>
                     <SelectItem
                       value="submitted"
-                      className="text-gray-900 dark:text-white text-right"
+                      className="text-foreground dark:text-white text-right"
                     >
                       ارسال شده
                     </SelectItem>
                     <SelectItem
                       value="under-review"
-                      className="text-gray-900 dark:text-white text-right"
+                      className="text-foreground dark:text-white text-right"
                     >
                       در حال بررسی
                     </SelectItem>
                     <SelectItem
                       value="in-progress"
-                      className="text-gray-900 dark:text-white text-right"
+                      className="text-foreground dark:text-white text-right"
                     >
                       در حال انجام
                     </SelectItem>
                     <SelectItem
                       value="resolved"
-                      className="text-gray-900 dark:text-white text-right"
+                      className="text-foreground dark:text-white text-right"
                     >
                       حل شده
                     </SelectItem>
                     <SelectItem
                       value="rejected"
-                      className="text-gray-900 dark:text-white text-right"
+                      className="text-foreground dark:text-white text-right"
                     >
                       رد شده
                     </SelectItem>
@@ -1012,26 +1012,26 @@ export default function AdminSupportPage() {
             <CardContent>
               <Table>
                 <TableHeader>
-                  <TableRow className="border-gray-200 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-950">
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                  <TableRow className="border-border hover:bg-muted dark:hover:bg-card">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       نوع
                     </TableHead>
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       عنوان
                     </TableHead>
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       نسخه
                     </TableHead>
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       اولویت
                     </TableHead>
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       وضعیت
                     </TableHead>
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       ارسال کننده
                     </TableHead>
-                    <TableHead className="text-right text-gray-900 dark:text-white">
+                    <TableHead className="text-right text-foreground dark:text-white">
                       تاریخ
                     </TableHead>
                   </TableRow>
@@ -1040,26 +1040,26 @@ export default function AdminSupportPage() {
                   {filteredIssues.map((issue) => (
                     <TableRow
                       key={issue.id}
-                      className="border-gray-200 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-950"
+                      className="border-border hover:bg-muted dark:hover:bg-card"
                     >
                       <TableCell>{getIssueTypeBadge(issue.type)}</TableCell>
-                      <TableCell className="text-gray-900 dark:text-white max-w-xs truncate">
+                      <TableCell className="text-foreground dark:text-white max-w-xs truncate">
                         {issue.title}
                       </TableCell>
                       <TableCell>
                         <Badge
                           variant="outline"
-                          className="bg-gray-50 dark:bg-gray-950 text-gray-700 dark:text-gray-300 border-gray-200 dark:border-gray-800"
+                          className="bg-muted dark:bg-card text-foreground dark:text-muted-foreground border-border"
                         >
                           {issue.version}
                         </Badge>
                       </TableCell>
                       <TableCell>{getPriorityBadge(issue.priority)}</TableCell>
                       <TableCell>{getIssueStatusBadge(issue.status)}</TableCell>
-                      <TableCell className="text-gray-600 dark:text-gray-400 text-sm">
+                      <TableCell className="text-muted-foreground text-sm">
                         {issue.submittedBy}
                       </TableCell>
-                      <TableCell className="text-gray-600 dark:text-gray-400 text-sm">
+                      <TableCell className="text-muted-foreground text-sm">
                         {issue.createdAt}
                       </TableCell>
                     </TableRow>

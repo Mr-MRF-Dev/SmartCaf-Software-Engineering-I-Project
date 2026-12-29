@@ -195,10 +195,10 @@ export default function ReservePage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-xl font-bold text-gray-900 dark:text-white">
+        <h1 className="text-xl font-bold text-foreground dark:text-white">
           رزرو غذا
         </h1>
-        <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
+        <p className="text-sm text-muted-foreground mt-1">
           روز و وعده مورد نظر را انتخاب کنید و غذای خود را رزرو نمایید.
         </p>
       </div>
@@ -259,12 +259,12 @@ export default function ReservePage() {
             {selectedMeal !== "all" && (
               <Badge
                 variant="outline"
-                className="bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300 border-blue-200 dark:border-blue-800"
+                className="bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800"
               >
                 {getMealLabel(selectedMeal)}
               </Badge>
             )}
-            <span className="text-gray-400">
+            <span className="text-muted-foreground">
               {menus.reduce((sum, m) => sum + m.foods.length, 0)} غذا موجود
             </span>
           </div>
@@ -280,12 +280,12 @@ export default function ReservePage() {
                       <Coffee className="w-4 h-4 text-amber-500" />
                     )}
                     {menu.meal === "lunch" && (
-                      <Sun className="w-4 h-4 text-orange-500" />
+                      <Sun className="w-4 h-4 text-amber-500" />
                     )}
                     {menu.meal === "dinner" && (
-                      <Moon className="w-4 h-4 text-indigo-500" />
+                      <Moon className="w-4 h-4 text-emerald-500" />
                     )}
-                    <h2 className="font-semibold text-gray-900 dark:text-white">
+                    <h2 className="font-semibold text-foreground dark:text-white">
                       {getMealLabel(menu.meal)}
                     </h2>
                     <Badge variant="secondary" className="text-xs">
@@ -307,10 +307,10 @@ export default function ReservePage() {
                             <div className="flex items-center gap-2">
                               <span className="text-3xl">{food.image}</span>
                               <div>
-                                <h3 className="font-semibold text-gray-900 dark:text-white">
+                                <h3 className="font-semibold text-foreground dark:text-white">
                                   {food.name}
                                 </h3>
-                                <p className="text-xs text-gray-500">
+                                <p className="text-xs text-muted-foreground">
                                   {food.calories} کالری
                                 </p>
                               </div>
@@ -336,7 +336,7 @@ export default function ReservePage() {
                               </Badge>
                             )}
                           </div>
-                          <p className="text-sm text-gray-600 dark:text-gray-400">
+                          <p className="text-sm text-muted-foreground">
                             {food.description}
                           </p>
                           {/* Portion sizes preview */}
@@ -344,7 +344,7 @@ export default function ReservePage() {
                             {food.portionSizes.map((p, i) => (
                               <span
                                 key={i}
-                                className="inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400"
+                                className="inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full bg-muted text-muted-foreground"
                               >
                                 <Scaling className="w-3 h-3" />
                                 {p.label}
@@ -376,7 +376,7 @@ export default function ReservePage() {
             <Card>
               <CardContent className="py-12 text-center">
                 <UtensilsCrossed className="w-12 h-12 text-gray-300 mx-auto mb-3" />
-                <p className="text-gray-500">
+                <p className="text-muted-foreground">
                   {selectedMeal !== "all"
                     ? `برنامه ${getMealLabel(selectedMeal)} برای این روز موجود نیست.`
                     : "برنامه غذایی برای این روز هنوز اعلام نشده است."}
@@ -438,12 +438,12 @@ export default function ReservePage() {
                 className="rounded-md"
               />
               <div className="mt-3 px-2 space-y-1.5">
-                <div className="flex items-center gap-2 text-xs text-gray-500">
+                <div className="flex items-center gap-2 text-xs text-muted-foreground">
                   <div className="w-3 h-3 rounded bg-emerald-100 dark:bg-emerald-900 border border-emerald-300" />
                   روزهای دارای برنامه غذایی
                 </div>
-                <div className="flex items-center gap-2 text-xs text-gray-400">
-                  <div className="w-3 h-3 rounded bg-gray-100 dark:bg-gray-800 border border-gray-300" />
+                <div className="flex items-center gap-2 text-xs text-muted-foreground">
+                  <div className="w-3 h-3 rounded bg-muted border border-border" />
                   بدون برنامه
                 </div>
               </div>
@@ -471,16 +471,16 @@ export default function ReservePage() {
               {/* Capacity Bar */}
               <div className="space-y-1.5">
                 <div className="flex items-center justify-between text-xs">
-                  <span className="flex items-center gap-1 text-gray-500 dark:text-gray-400">
+                  <span className="flex items-center gap-1 text-muted-foreground">
                     <Users className="w-3.5 h-3.5" />
                     ظرفیت
                   </span>
-                  <span className="font-medium text-gray-700 dark:text-gray-300">
+                  <span className="font-medium text-foreground dark:text-muted-foreground">
                     {toPersianDigits(cafeteriaStatus.currentCapacity)} /{" "}
                     {toPersianDigits(cafeteriaStatus.maxCapacity)}
                   </span>
                 </div>
-                <div className="w-full h-2.5 bg-gray-100 dark:bg-gray-800 rounded-full overflow-hidden">
+                <div className="w-full h-2.5 bg-muted rounded-full overflow-hidden">
                   <div
                     className={`h-full rounded-full transition-all ${
                       cafeteriaStatus.currentCapacity /
@@ -498,7 +498,7 @@ export default function ReservePage() {
                     }}
                   />
                 </div>
-                <p className="text-[10px] text-gray-400">
+                <p className="text-[10px] text-muted-foreground">
                   {cafeteriaStatus.currentCapacity /
                     cafeteriaStatus.maxCapacity >
                   0.8
@@ -513,20 +513,20 @@ export default function ReservePage() {
 
               {/* Stats Row */}
               <div className="grid grid-cols-2 gap-2">
-                <div className="flex items-center gap-2 p-2 rounded-lg bg-gray-50 dark:bg-gray-800">
-                  <Users className="w-4 h-4 text-blue-500" />
+                <div className="flex items-center gap-2 p-2 rounded-lg bg-muted">
+                  <Users className="w-4 h-4 text-emerald-500" />
                   <div>
-                    <p className="text-xs text-gray-500">صف انتظار</p>
-                    <p className="text-sm font-bold text-gray-900 dark:text-white">
+                    <p className="text-xs text-muted-foreground">صف انتظار</p>
+                    <p className="text-sm font-bold text-foreground dark:text-white">
                       {toPersianDigits(cafeteriaStatus.queueLength)} نفر
                     </p>
                   </div>
                 </div>
-                <div className="flex items-center gap-2 p-2 rounded-lg bg-gray-50 dark:bg-gray-800">
+                <div className="flex items-center gap-2 p-2 rounded-lg bg-muted">
                   <Clock className="w-4 h-4 text-amber-500" />
                   <div>
-                    <p className="text-xs text-gray-500">زمان انتظار</p>
-                    <p className="text-sm font-bold text-gray-900 dark:text-white">
+                    <p className="text-xs text-muted-foreground">زمان انتظار</p>
+                    <p className="text-sm font-bold text-foreground dark:text-white">
                       ~{toPersianDigits(cafeteriaStatus.estimatedWait)} دقیقه
                     </p>
                   </div>
@@ -543,7 +543,7 @@ export default function ReservePage() {
               </div>
 
               {/* Last Updated */}
-              <p className="text-[10px] text-gray-400 text-center">
+              <p className="text-[10px] text-muted-foreground text-center">
                 آخرین بروزرسانی: {cafeteriaStatus.lastUpdated}
               </p>
             </CardContent>
@@ -567,7 +567,7 @@ export default function ReservePage() {
                     className={`w-full flex items-center justify-between p-2 rounded-lg text-sm transition-colors ${
                       selectedMeal === menu.meal
                         ? "bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300"
-                        : "hover:bg-gray-50 dark:hover:bg-gray-800 text-gray-600 dark:text-gray-400"
+                        : "hover:bg-muted dark:hover:bg-muted text-muted-foreground"
                     }`}
                   >
                     <span className="flex items-center gap-2">
@@ -585,7 +585,7 @@ export default function ReservePage() {
                 ))}
               {mockMenuSchedule.filter((m) => m.date === selectedDate)
                 .length === 0 && (
-                <p className="text-xs text-gray-400 text-center py-2">
+                <p className="text-xs text-muted-foreground text-center py-2">
                   بدون برنامه
                 </p>
               )}
@@ -605,11 +605,11 @@ export default function ReservePage() {
           </DialogHeader>
           {selectedFood && (
             <div className="space-y-4">
-              <div className="flex items-center gap-3 p-3 bg-gray-50 dark:bg-gray-800 rounded-lg">
+              <div className="flex items-center gap-3 p-3 bg-muted rounded-lg">
                 <span className="text-3xl">{selectedFood.image}</span>
                 <div>
                   <p className="font-semibold">{selectedFood.name}</p>
-                  <p className="text-sm text-gray-500">
+                  <p className="text-sm text-muted-foreground">
                     {selectedDate} -{" "}
                     {getMealLabel(
                       menus.find((m) => m.foods.includes(selectedFood))?.meal ||
@@ -621,7 +621,7 @@ export default function ReservePage() {
 
               {/* Portion Selection */}
               <div className="space-y-2">
-                <p className="text-sm font-medium text-gray-700 dark:text-gray-300 flex items-center gap-1">
+                <p className="text-sm font-medium text-foreground dark:text-muted-foreground flex items-center gap-1">
                   <Scaling className="w-4 h-4" />
                   حجم غذا (اندازه پرس):
                 </p>
@@ -651,7 +651,7 @@ export default function ReservePage() {
 
               {/* Delivery Type Selection */}
               <div className="space-y-2">
-                <p className="text-sm font-medium text-gray-700 dark:text-gray-300 flex items-center gap-1">
+                <p className="text-sm font-medium text-foreground dark:text-muted-foreground flex items-center gap-1">
                   <Package className="w-4 h-4" />
                   نوع تحویل‌گیری:
                 </p>
@@ -663,14 +663,14 @@ export default function ReservePage() {
                       className={`flex items-center gap-2 p-3 rounded-lg border-2 transition-all text-right ${
                         selectedDelivery === opt.value
                           ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-950"
-                          : "border-gray-200 dark:border-gray-700 hover:border-gray-300 dark:hover:border-gray-600"
+                          : "border-border hover:border-border dark:hover:border-gray-600"
                       }`}
                     >
                       <opt.icon
                         className={`w-5 h-5 ${
                           selectedDelivery === opt.value
                             ? "text-emerald-600"
-                            : "text-gray-400"
+                            : "text-muted-foreground"
                         }`}
                       />
                       <div>
@@ -678,12 +678,12 @@ export default function ReservePage() {
                           className={`text-sm font-medium ${
                             selectedDelivery === opt.value
                               ? "text-emerald-700 dark:text-emerald-300"
-                              : "text-gray-700 dark:text-gray-300"
+                              : "text-foreground dark:text-muted-foreground"
                           }`}
                         >
                           {opt.label}
                         </p>
-                        <p className="text-[11px] text-gray-400">
+                        <p className="text-[11px] text-muted-foreground">
                           {opt.description}
                         </p>
                       </div>
@@ -696,10 +696,10 @@ export default function ReservePage() {
               </div>
 
               <div className="p-3 bg-emerald-50 dark:bg-emerald-950 rounded-lg text-center">
-                <p className="text-sm text-gray-600 dark:text-gray-400">
+                <p className="text-sm text-muted-foreground">
                   مبلغ قابل پرداخت
                 </p>
-                <p className="text-xs text-gray-400 mt-0.5">
+                <p className="text-xs text-muted-foreground mt-0.5">
                   {selectedFood?.portionSizes[selectedPortion]?.label} ·{" "}
                   {
                     deliveryOptions.find((d) => d.value === selectedDelivery)

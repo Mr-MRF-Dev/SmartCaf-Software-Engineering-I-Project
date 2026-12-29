@@ -15,26 +15,26 @@ export default function AIReservePage() {
   return (
     <div className="space-y-6">
       <div className="flex items-center gap-3">
-        <div className="w-11 h-11 rounded-xl bg-purple-100 flex items-center justify-center">
-          <Brain className="w-6 h-6 text-purple-600" />
+        <div className="w-11 h-11 rounded-xl bg-emerald-100 dark:bg-emerald-900/50 flex items-center justify-center">
+          <Brain className="w-6 h-6 text-emerald-700 dark:text-emerald-300" />
         </div>
         <div>
-          <h1 className="text-xl font-bold text-gray-900 dark:text-white">
+          <h1 className="text-xl font-bold text-foreground dark:text-white">
             پیشنهاد هوشمند غذا
           </h1>
-          <p className="text-sm text-gray-500 dark:text-gray-400">
+          <p className="text-sm text-muted-foreground">
             بر اساس سابقه سفارشات و سلیقه شما، بهترین غذاها را پیشنهاد می‌دهیم.
           </p>
         </div>
       </div>
 
       {/* AI Analysis Card */}
-      <Card className="border-purple-200 dark:border-purple-800 bg-gradient-to-l from-purple-50 to-white dark:from-purple-950 dark:to-gray-900">
+      <Card className="border-emerald-200 bg-emerald-50/60 dark:border-emerald-900 dark:bg-emerald-950/30">
         <CardContent className="p-5">
           <div className="flex items-start gap-3">
-            <Sparkles className="w-5 h-5 text-purple-500 mt-0.5 shrink-0" />
+            <Sparkles className="w-5 h-5 text-emerald-700 dark:text-emerald-300 mt-0.5 shrink-0" />
             <div className="space-y-2">
-              <p className="text-sm text-gray-700 dark:text-gray-300">
+              <p className="text-sm text-foreground dark:text-muted-foreground">
                 <strong>تحلیل هوش مصنوعی:</strong> با بررسی ۵ سفارش اخیر شما،
                 متوجه شدیم که بیشتر به غذاهای با گوشت و مرغ علاقه‌مندید. همچنین
                 معمولاً وعده ناهار را رزرو می‌کنید.
@@ -42,19 +42,19 @@ export default function AIReservePage() {
               <div className="flex flex-wrap gap-2">
                 <Badge
                   variant="outline"
-                  className="text-purple-600 border-purple-300"
+                  className="text-emerald-700 dark:text-emerald-300 border-emerald-300 dark:border-emerald-800"
                 >
                   🍖 علاقه به پروتئین
                 </Badge>
                 <Badge
                   variant="outline"
-                  className="text-purple-600 border-purple-300"
+                  className="text-emerald-700 dark:text-emerald-300 border-emerald-300 dark:border-emerald-800"
                 >
                   🕐 وعده ناهار
                 </Badge>
                 <Badge
                   variant="outline"
-                  className="text-purple-600 border-purple-300"
+                  className="text-emerald-700 dark:text-emerald-300 border-emerald-300 dark:border-emerald-800"
                 >
                   📊 پرس معمولی
                 </Badge>
@@ -66,14 +66,14 @@ export default function AIReservePage() {
 
       {/* Recommendations */}
       <div className="space-y-4">
-        <h2 className="font-semibold text-gray-900 dark:text-white">
+        <h2 className="font-semibold text-foreground dark:text-white">
           پیشنهادات ویژه برای شما
         </h2>
         {mockAIRecommendations.map((rec, idx) => (
           <Card
             key={idx}
             className={`transition-all hover:shadow-md ${
-              idx === 0 ? "border-purple-300 ring-1 ring-purple-200" : ""
+              idx === 0 ? "border-emerald-300 ring-1 ring-emerald-200 dark:border-emerald-800 dark:ring-emerald-900" : ""
             }`}
           >
             <CardContent className="p-4">
@@ -89,21 +89,21 @@ export default function AIReservePage() {
                   </div>
                   <div>
                     <div className="flex items-center gap-2">
-                      <h3 className="font-semibold text-gray-900 dark:text-white">
+                      <h3 className="font-semibold text-foreground dark:text-white">
                         {rec.foodItem.name}
                       </h3>
                       {idx === 0 && (
-                        <Badge className="bg-purple-100 text-purple-700 text-xs">
+                        <Badge className="bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-200 text-xs">
                           بهترین انتخاب
                         </Badge>
                       )}
                     </div>
-                    <p className="text-sm text-gray-500 mt-1">{rec.reason}</p>
+                    <p className="text-sm text-muted-foreground mt-1">{rec.reason}</p>
                     <div className="flex items-center gap-3 mt-2">
                       <span className="text-sm font-bold text-emerald-600">
                         {formatPrice(rec.foodItem.price)}
                       </span>
-                      <span className="text-xs text-gray-400">
+                      <span className="text-xs text-muted-foreground">
                         {rec.foodItem.calories} کالری
                       </span>
                     </div>
@@ -111,10 +111,10 @@ export default function AIReservePage() {
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="text-center">
-                    <div className="text-lg font-bold text-purple-600">
+                    <div className="text-lg font-bold text-emerald-700 dark:text-emerald-300">
                       {rec.matchScore}%
                     </div>
-                    <div className="text-xs text-gray-400">تطابق</div>
+                    <div className="text-xs text-muted-foreground">تطابق</div>
                   </div>
                   <Button
                     className="bg-emerald-600 hover:bg-emerald-700 gap-1"
@@ -132,7 +132,7 @@ export default function AIReservePage() {
 
       {/* Popular This Week */}
       <div className="space-y-4">
-        <h2 className="font-semibold text-gray-900 dark:text-white">
+        <h2 className="font-semibold text-foreground dark:text-white">
           محبوب‌ترین غذاهای این هفته
         </h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">

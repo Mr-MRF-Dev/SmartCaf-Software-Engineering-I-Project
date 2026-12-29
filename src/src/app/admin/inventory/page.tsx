@@ -67,10 +67,10 @@ export default function InventoryPage() {
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
-          <h1 className="text-xl font-bold text-gray-900 dark:text-white">
+          <h1 className="text-xl font-bold text-foreground dark:text-white">
             مدیریت انبار
           </h1>
-          <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
+          <p className="text-sm text-muted-foreground mt-1">
             موجودی مواد اولیه و کالاها را مدیریت کنید.
           </p>
         </div>
@@ -87,11 +87,11 @@ export default function InventoryPage() {
       <div className="grid grid-cols-3 gap-4">
         <Card>
           <CardContent className="pt-4 pb-3 px-4 text-center">
-            <Package className="w-6 h-6 text-blue-600 mx-auto" />
-            <p className="text-2xl font-bold text-gray-900 dark:text-white mt-1">
+            <Package className="w-6 h-6 text-emerald-600 mx-auto" />
+            <p className="text-2xl font-bold text-foreground dark:text-white mt-1">
               {mockInventory.length}
             </p>
-            <p className="text-xs text-gray-500 dark:text-gray-400">کل اقلام</p>
+            <p className="text-xs text-muted-foreground">کل اقلام</p>
           </CardContent>
         </Card>
         <Card
@@ -103,10 +103,10 @@ export default function InventoryPage() {
         >
           <CardContent className="pt-4 pb-3 px-4 text-center">
             <AlertTriangle className="w-6 h-6 text-amber-600 mx-auto" />
-            <p className="text-2xl font-bold text-gray-900 dark:text-white mt-1">
+            <p className="text-2xl font-bold text-foreground dark:text-white mt-1">
               {lowStockCount}
             </p>
-            <p className="text-xs text-gray-500 dark:text-gray-400">
+            <p className="text-xs text-muted-foreground">
               کمبود موجودی
             </p>
           </CardContent>
@@ -114,10 +114,10 @@ export default function InventoryPage() {
         <Card>
           <CardContent className="pt-4 pb-3 px-4 text-center">
             <CheckCircle2 className="w-6 h-6 text-emerald-600 mx-auto" />
-            <p className="text-2xl font-bold text-gray-900 dark:text-white mt-1">
+            <p className="text-2xl font-bold text-foreground dark:text-white mt-1">
               {mockInventory.length - lowStockCount}
             </p>
-            <p className="text-xs text-gray-500 dark:text-gray-400">
+            <p className="text-xs text-muted-foreground">
               موجودی کافی
             </p>
           </CardContent>
@@ -129,7 +129,7 @@ export default function InventoryPage() {
         <CardContent className="p-4">
           <div className="flex flex-col sm:flex-row gap-3">
             <div className="relative flex-1">
-              <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+              <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
               <Input
                 placeholder="جستجو در انبار..."
                 className="pr-9"
@@ -204,7 +204,7 @@ export default function InventoryPage() {
                       </Badge>
                     )}
                   </TableCell>
-                  <TableCell className="text-gray-500 text-sm">
+                  <TableCell className="text-muted-foreground text-sm">
                     {item.lastUpdated}
                   </TableCell>
                   <TableCell>

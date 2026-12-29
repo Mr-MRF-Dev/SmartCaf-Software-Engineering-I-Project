@@ -72,10 +72,10 @@ export default function MenuManagementPage() {
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
-          <h1 className="text-xl font-bold text-gray-900 dark:text-white">
+          <h1 className="text-xl font-bold text-foreground dark:text-white">
             تعیین برنامه غذایی
           </h1>
-          <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
+          <p className="text-sm text-muted-foreground mt-1">
             برنامه غذایی هر روز را مدیریت کنید.
           </p>
         </div>
@@ -95,7 +95,7 @@ export default function MenuManagementPage() {
             key={date}
             variant={selectedDate === date ? "default" : "outline"}
             className={
-              selectedDate === date ? "bg-slate-800 hover:bg-slate-900" : ""
+              selectedDate === date ? "bg-emerald-800 hover:bg-emerald-900" : ""
             }
             onClick={() => setSelectedDate(date)}
           >
@@ -129,7 +129,7 @@ export default function MenuManagementPage() {
                         <span className="text-2xl">{food.image}</span>
                         <div>
                           <p className="font-medium text-sm">{food.name}</p>
-                          <p className="text-xs text-gray-500">
+                          <p className="text-xs text-muted-foreground">
                             {formatPrice(food.price)} | {food.calories} کالری
                           </p>
                           <Badge
@@ -144,14 +144,14 @@ export default function MenuManagementPage() {
                         <Button
                           size="icon"
                           variant="ghost"
-                          className="w-7 h-7 text-gray-400 hover:text-blue-600"
+                          className="w-7 h-7 text-muted-foreground hover:text-emerald-600"
                         >
                           <Pencil className="w-3.5 h-3.5" />
                         </Button>
                         <Button
                           size="icon"
                           variant="ghost"
-                          className="w-7 h-7 text-gray-400 hover:text-red-600"
+                          className="w-7 h-7 text-muted-foreground hover:text-red-600"
                           onClick={() => handleRemoveFood(menu.id, food.id)}
                         >
                           <Trash2 className="w-3.5 h-3.5" />
@@ -168,7 +168,7 @@ export default function MenuManagementPage() {
         <Card>
           <CardContent className="py-12 text-center">
             <UtensilsCrossed className="w-12 h-12 text-gray-300 mx-auto mb-3" />
-            <p className="text-gray-500">
+            <p className="text-muted-foreground">
               برنامه غذایی برای این روز تنظیم نشده است.
             </p>
             <Button
@@ -193,13 +193,13 @@ export default function MenuManagementPage() {
                 key={food.id}
                 className={`border rounded-lg p-3 text-center space-y-1 ${
                   !food.available
-                    ? "opacity-60 bg-gray-50 dark:bg-gray-800"
+                    ? "opacity-60 bg-muted"
                     : ""
                 }`}
               >
                 <div className="text-2xl">{food.image}</div>
                 <p className="font-medium text-sm">{food.name}</p>
-                <p className="text-xs text-gray-500">
+                <p className="text-xs text-muted-foreground">
                   {formatPrice(food.price)}
                 </p>
                 <Badge

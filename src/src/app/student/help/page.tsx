@@ -238,7 +238,7 @@ function getSeverityBadge(severity: string) {
       return (
         <Badge
           variant="outline"
-          className="bg-gray-50 dark:bg-gray-900 text-gray-600 dark:text-gray-400 border-gray-300 dark:border-gray-700"
+          className="bg-muted dark:bg-card text-muted-foreground border-border"
         >
           کم
         </Badge>
@@ -256,7 +256,7 @@ function getSeverityBadge(severity: string) {
       return (
         <Badge
           variant="outline"
-          className="bg-orange-50 dark:bg-orange-950 text-orange-700 dark:text-orange-300 border-orange-300 dark:border-orange-700"
+          className="bg-amber-50 dark:bg-amber-950 text-amber-700 dark:text-amber-300 border-amber-300 dark:border-amber-700"
         >
           بالا
         </Badge>
@@ -307,11 +307,11 @@ export default function HelpPage() {
     <div className="space-y-6">
       {/* Header */}
       <div>
-        <h1 className="text-xl font-bold text-gray-900 dark:text-white flex items-center gap-2">
+        <h1 className="text-xl font-bold text-foreground dark:text-white flex items-center gap-2">
           <BookOpen className="w-5 h-5 text-emerald-600" />
           راهنمای استفاده از سامانه
         </h1>
-        <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
+        <p className="text-sm text-muted-foreground mt-1">
           پاسخ سوالات متداول و کدهای خطای سامانه را در اینجا بیابید.
         </p>
       </div>
@@ -333,7 +333,7 @@ export default function HelpPage() {
         <TabsContent value="faq" className="mt-4 space-y-4" dir="rtl">
           {/* Search */}
           <div className="relative">
-            <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+            <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <Input
               placeholder="جستجو در سوالات متداول..."
               className="pr-9"
@@ -363,23 +363,23 @@ export default function HelpPage() {
                       >
                         <button
                           onClick={() => toggleFaq(faqId)}
-                          className={`w-full flex items-center justify-between p-3 text-right hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors ${
-                            isOpen ? "bg-gray-50 dark:bg-gray-800" : ""
+                          className={`w-full flex items-center justify-between p-3 text-right hover:bg-muted dark:hover:bg-muted transition-colors ${
+                            isOpen ? "bg-muted" : ""
                           }`}
                         >
-                          <span className="text-sm font-medium text-gray-900 dark:text-white flex items-center gap-2">
+                          <span className="text-sm font-medium text-foreground dark:text-white flex items-center gap-2">
                             <HelpCircle className="w-4 h-4 text-emerald-500 shrink-0" />
                             {item.q}
                           </span>
                           {isOpen ? (
-                            <ChevronUp className="w-4 h-4 text-gray-400 shrink-0" />
+                            <ChevronUp className="w-4 h-4 text-muted-foreground shrink-0" />
                           ) : (
-                            <ChevronDown className="w-4 h-4 text-gray-400 shrink-0" />
+                            <ChevronDown className="w-4 h-4 text-muted-foreground shrink-0" />
                           )}
                         </button>
                         {isOpen && (
                           <div className="px-3 pb-3 pt-1 border-t bg-emerald-50/50 dark:bg-emerald-950/30">
-                            <p className="text-sm text-gray-600 dark:text-gray-300 leading-7 pr-6">
+                            <p className="text-sm text-muted-foreground leading-7 pr-6">
                               {item.a}
                             </p>
                           </div>
@@ -394,7 +394,7 @@ export default function HelpPage() {
             <Card>
               <CardContent className="py-12 text-center">
                 <HelpCircle className="w-12 h-12 text-gray-300 mx-auto mb-3" />
-                <p className="text-gray-500">سوالی با این عبارت یافت نشد.</p>
+                <p className="text-muted-foreground">سوالی با این عبارت یافت نشد.</p>
               </CardContent>
             </Card>
           )}
@@ -404,7 +404,7 @@ export default function HelpPage() {
         <TabsContent value="errors" className="mt-4 space-y-4" dir="rtl">
           {/* Search */}
           <div className="relative">
-            <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+            <Search className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <Input
               placeholder="جستجو کد خطا (مثلاً ERR-2001) یا عنوان..."
               className="pr-9"
@@ -415,7 +415,7 @@ export default function HelpPage() {
           </div>
 
           {/* Legend */}
-          <div className="flex flex-wrap items-center gap-3 text-xs text-gray-500">
+          <div className="flex flex-wrap items-center gap-3 text-xs text-muted-foreground">
             <span>سطح اهمیت:</span>
             {getSeverityBadge("low")}
             {getSeverityBadge("medium")}
@@ -431,7 +431,7 @@ export default function HelpPage() {
                   <CardContent className="p-0">
                     <div className="flex flex-col sm:flex-row">
                       {/* Code Column */}
-                      <div className="sm:w-36 bg-gray-50 dark:bg-gray-900 p-4 flex sm:flex-col items-center sm:items-start justify-between sm:justify-start gap-2 border-b sm:border-b-0 sm:border-l border-gray-200 dark:border-gray-800">
+                      <div className="sm:w-36 bg-muted dark:bg-card p-4 flex sm:flex-col items-center sm:items-start justify-between sm:justify-start gap-2 border-b sm:border-b-0 sm:border-l border-border">
                         <code className="text-sm font-mono font-bold text-red-600 dark:text-red-400">
                           {err.code}
                         </code>
@@ -440,11 +440,11 @@ export default function HelpPage() {
 
                       {/* Content */}
                       <div className="flex-1 p-4 space-y-2">
-                        <h3 className="font-semibold text-gray-900 dark:text-white text-sm flex items-center gap-2">
+                        <h3 className="font-semibold text-foreground dark:text-white text-sm flex items-center gap-2">
                           <AlertTriangle className="w-4 h-4 text-amber-500 shrink-0" />
                           {err.title}
                         </h3>
-                        <p className="text-sm text-gray-500 dark:text-gray-400">
+                        <p className="text-sm text-muted-foreground">
                           {err.description}
                         </p>
                         <div className="flex items-start gap-2 bg-emerald-50 dark:bg-emerald-950/40 rounded-lg p-2.5">
@@ -465,7 +465,7 @@ export default function HelpPage() {
             <Card>
               <CardContent className="py-12 text-center">
                 <AlertTriangle className="w-12 h-12 text-gray-300 mx-auto mb-3" />
-                <p className="text-gray-500">
+                <p className="text-muted-foreground">
                   کد خطایی با این مشخصات یافت نشد.
                 </p>
               </CardContent>
@@ -483,10 +483,10 @@ export default function HelpPage() {
                 <HelpCircle className="w-6 h-6 text-emerald-600 dark:text-emerald-400" />
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 dark:text-white mb-1">
+                <h3 className="font-semibold text-foreground dark:text-white mb-1">
                   پاسخ سوال خود را پیدا نکردید؟
                 </h3>
-                <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">
+                <p className="text-sm text-muted-foreground mb-2">
                   با تیم پشتیبانی ما تماس بگیرید یا یک تیکت ثبت کنید.
                 </p>
                 <div className="flex flex-wrap gap-3 text-sm">

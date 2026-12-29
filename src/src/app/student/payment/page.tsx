@@ -67,10 +67,10 @@ export default function PaymentPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-xl font-bold text-gray-900 dark:text-white">
+        <h1 className="text-xl font-bold text-foreground dark:text-white">
           پرداخت و کیف پول
         </h1>
-        <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
+        <p className="text-sm text-muted-foreground mt-1">
           موجودی خود را مدیریت کنید و رزروهای خود را پرداخت نمایید.
         </p>
       </div>
@@ -80,7 +80,7 @@ export default function PaymentPage() {
         <CardContent className="p-6">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div className="flex items-center gap-4">
-              <div className="w-14 h-14 rounded-xl bg-white/20 flex items-center justify-center">
+              <div className="w-14 h-14 rounded-xl bg-card/20 flex items-center justify-center">
                 <Wallet className="w-7 h-7" />
               </div>
               <div>
@@ -91,7 +91,7 @@ export default function PaymentPage() {
               </div>
             </div>
             <Button
-              className="bg-white text-emerald-700 hover:bg-emerald-50 gap-2"
+              className="bg-card text-emerald-700 hover:bg-emerald-50 gap-2"
               onClick={() => setShowCharge(true)}
             >
               <ArrowUpCircle className="w-4 h-4" />
@@ -121,11 +121,11 @@ export default function PaymentPage() {
                     <span className="text-2xl">{res.foodItem.image}</span>
                     <div>
                       <p className="text-sm font-medium">{res.foodItem.name}</p>
-                      <p className="text-xs text-gray-500">{res.date}</p>
+                      <p className="text-xs text-muted-foreground">{res.date}</p>
                     </div>
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="text-sm font-bold text-gray-700">
+                    <span className="text-sm font-bold text-foreground">
                       {formatPrice(res.totalPrice)}
                     </span>
                     <Button
@@ -144,7 +144,7 @@ export default function PaymentPage() {
             ) : (
               <div className="text-center py-8">
                 <CheckCircle2 className="w-10 h-10 text-emerald-300 mx-auto mb-2" />
-                <p className="text-sm text-gray-500">
+                <p className="text-sm text-muted-foreground">
                   همه رزروهای شما پرداخت شده است.
                 </p>
               </div>
@@ -156,7 +156,7 @@ export default function PaymentPage() {
         <Card>
           <CardHeader className="pb-3">
             <CardTitle className="text-base flex items-center gap-2">
-              <CreditCard className="w-4 h-4 text-blue-600" />
+              <CreditCard className="w-4 h-4 text-emerald-600" />
               تراکنش‌های اخیر
             </CardTitle>
           </CardHeader>
@@ -164,20 +164,20 @@ export default function PaymentPage() {
             {mockTransactions.slice(0, 5).map((tx) => (
               <div
                 key={tx.id}
-                className="flex items-center justify-between p-2 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-800"
+                className="flex items-center justify-between p-2 rounded-lg hover:bg-muted dark:hover:bg-muted"
               >
                 <div className="flex items-center gap-3">
                   <div
                     className={`w-8 h-8 rounded-full flex items-center justify-center ${
                       tx.type === "charge"
-                        ? "bg-green-100"
+                        ? "bg-emerald-100"
                         : tx.type === "refund"
                           ? "bg-amber-100"
                           : "bg-red-100"
                     }`}
                   >
                     {tx.type === "charge" ? (
-                      <ArrowUpCircle className="w-4 h-4 text-green-600" />
+                      <ArrowUpCircle className="w-4 h-4 text-emerald-600" />
                     ) : tx.type === "refund" ? (
                       <ArrowUpCircle className="w-4 h-4 text-amber-600" />
                     ) : (
@@ -186,12 +186,12 @@ export default function PaymentPage() {
                   </div>
                   <div>
                     <p className="text-sm">{tx.description}</p>
-                    <p className="text-xs text-gray-400">{tx.date}</p>
+                    <p className="text-xs text-muted-foreground">{tx.date}</p>
                   </div>
                 </div>
                 <span
                   className={`text-sm font-medium ${
-                    tx.type === "payment" ? "text-red-600" : "text-green-600"
+                    tx.type === "payment" ? "text-red-600" : "text-emerald-600"
                   }`}
                 >
                   {tx.type === "payment" ? "-" : "+"}
